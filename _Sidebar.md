@@ -8,12 +8,10 @@ SUMÁRIO
         - [Questões de Pesquisa]()
         - [Estratégia de Pesquisa]()
         - [Critérios de Seleção]()
-     - [Checklist de Avaliação de Qualidade]()
      - [Formulário de Extração de Dados]()
    - [Condução](https://github.com/julianamareco/TCC/wiki/Condu%C3%A7%C3%A3o)
      - [Estudos Importados]()
      - [Estudos Selecionados]()
-     - [Avaliação de Qualidade]()
      - [Extração de Dados]()
      - [Análise de Dados]()
 
