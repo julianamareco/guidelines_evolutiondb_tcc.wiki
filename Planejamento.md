@@ -16,11 +16,11 @@
 | ------------- | ------------- |
 ||
 
-### Estratégia de Pesquisa
+### String de Busca
 
-### Keywords e Sinônimos
-
-### String e Bases de Busca
+|Keywords | Sinônimos|
+|--------|-------|
+|||
 
 |String de Busca Base|
 |-------------------|
@@ -40,6 +40,7 @@
 |----------|---------|
 |||
 
+### Estratégia de Pesquisa
 
 ## Formulário de Extração de Dados
 ***
