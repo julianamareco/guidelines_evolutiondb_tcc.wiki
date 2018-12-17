@@ -1,18 +1,18 @@
-### Strings de Busca
+## Strings de Busca
 ***
 
 | Nome da Base| URL | String de Busca | Número de Estudos Retornados
 | ------------- | ------------- | ------------- | ------------- |
 |||||
 
-### Estudos Importados
+## Estudos Importados
 ***
 
-### Estudos Selecionados
+## Estudos Selecionados
 ***
 
-### Extração de Dados
+## Extração de Dados
 ***
 
-### Análise de Dados
+## Análise de Dados
 ***
