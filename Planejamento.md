@@ -3,7 +3,7 @@
 
 ### GQM
 
-**Goal**: Analisar o estado da arte em Banco de Dados com a intenção de projetar e evoluir de forma que seja possível sincronizar e atualizar o mesmo para diversos usuários ao mesmo tempo.
+**Goal**: Analisar o estado da arte em Banco de Dados com a intenção de projetar e evoluir modelos físicos de forma que seja possível sincronizar e atualizar o mesmo para diversos usuários ao mesmo tempo.
 
 **Question**: Quais as técnicas, tecnologias, processos e abordagens que realizam a evolução de banco de dados?
 
