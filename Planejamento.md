@@ -9,10 +9,12 @@
 
 **Metric**: ?????
 
-### Questões de Pesquisa
-|ID|Questão de Pesquisa|
+### Objetivos de Pesquisa
+|ID|Objetivo de Pesquisa|
 | ------------- | ------------- |
-||
+|||
+|||
+|||
 
 ### String de Busca
 
