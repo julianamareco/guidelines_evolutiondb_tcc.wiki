@@ -1,19 +1,26 @@
-### Protocolo
+## Protocolo
 ***
 
-#### Objetivos
-#### GQM
+### Objetivos
 
-#### Questões de Pesquisa
+### GQM
+
+**Goal**:
+
+**Question**:
+
+**Metric**:
+
+### Questões de Pesquisa
 |ID|Questão de Pesquisa|
 | ------------- | ------------- |
 ||
 
-#### Estratégia de Pesquisa
+### Estratégia de Pesquisa
 
-#### Keywords e Sinônimos
+### Keywords e Sinônimos
 
-#### String e Bases de Busca
+### String e Bases de Busca
 
 |String de Busca Base|
 |-------------------|
@@ -23,7 +30,7 @@
 | ------------- | ------------- |
 |||
 
-#### Critério de Seleção
+### Critério de Seleção
 
 |ID|Critério de Inclusão|
 |----------|---------|
@@ -34,7 +41,7 @@
 |||
 
 
-### Formulário de Extração de Dados
+## Formulário de Extração de Dados
 ***
 | Dados a Extrair | Descrição |
 |-------|-------|
