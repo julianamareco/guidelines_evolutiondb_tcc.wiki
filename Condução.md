@@ -1,3 +1,6 @@
+### Strings de Busca
+***
+
 ### Estudos Importados
 ***
 
