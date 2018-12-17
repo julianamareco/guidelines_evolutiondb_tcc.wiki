@@ -19,7 +19,7 @@
 |Keywords | Sinônimos|
 |--------|-------|
 |Database|data model, data base, data-base, schema|
-|Evolution|evolutionary, evolutive, refactoring, reengineering, continuous deploy, continuous integration. continuous deliver, continuous release, continuous experiment|
+|Evolution|evolutionary, evolutive, refactoring, reengineering, continuous deploy, continuous integration, continuous deliver, continuous release, continuous experiment|
 |Automation|pipeline, transformation, release engineering, configuration management|
 
 |String de Busca Base|
