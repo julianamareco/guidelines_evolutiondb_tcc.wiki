@@ -1,15 +1,13 @@
 ## Protocolo
 ***
 
-### Objetivos
-
 ### GQM
 
-**Goal**:
+**Goal**: Analisar o estado da arte em Banco de Dados com a intenção de projetar e evoluir de forma que seja possível sincronizar e atualizar o mesmo para diversos usuários ao mesmo tempo.
 
-**Question**:
+**Question**: Quais as técnicas, tecnologias, processos e abordagens que realizam a evolução de banco de dados?
 
-**Metric**:
+**Metric**: ?????
 
 ### Questões de Pesquisa
 |ID|Questão de Pesquisa|
