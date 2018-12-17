@@ -13,15 +13,15 @@
 
 #### Keywords e Sinônimos
 
-#### String de Busca
+#### String e Bases de Busca
 
 |String de Busca Base|
 |-------------------|
 ||
 
-| Nome da Base| URL | String de Busca | Número de Estudos Retornados
-| ------------- | ------------- | ------------- | ------------- |
-|||||
+| Nome da Base| URL |
+| ------------- | ------------- |
+|||
 
 #### Critério de Seleção
 
