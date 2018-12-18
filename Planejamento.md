@@ -18,7 +18,7 @@ RQ4 - Quais são os benefícios e os malefícios relatados pelos estudos? Dos es
 
 RQ5 - Quais as diferenças entre as propostas de evolução de banco de dados pré e pós o surgimento de entrega contínua/DevOps? Nosso objetivo é caracterizar as diferentes necessidades e consequentes soluções, relatando assim os gaps de pesquisa na área.
 
-**Metric**: ?????
+**Metric**: Análise Estatística Descritiva
 
 ### Objetivos de Pesquisa
 |ID|Objetivo de Pesquisa|
