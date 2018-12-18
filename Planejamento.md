@@ -1,18 +1,27 @@
 ## Protocolo
 ***
+Em cenários modernos de desenvolvimento de software que incluem tarefas automatizadas em pipelines de integração contínua, a definição de procedimento para evolução de bancos de dados se torna obrigatória. Uma vez que SGBDs não proveem instruções para procedimentos de evolução de modelos físicos de banco de dados, cabe à equipe de desenvolvimento decidir quais estratégias para evolução adotar. Ou seja, a definição de procedimentos/sub-rotinas de evolução depende do know how dos desenvolvedores quanto à linhas guia, ferramentas e boas práticas que permitam a automação destas rotinas via scripts para pipelines de integração contínua. Neste sentido, a literatura da área carece de um mapeamento das linhas guias propostas para a definição dos procedimentos de evolução de bancos de dados.
 
 ### GQM
 
-**Goal**: Analisar o estado da arte em Banco de Dados com a intenção de projetar e evoluir modelos físicos de forma que seja possível sincronizar e atualizar o mesmo para diversos usuários ao mesmo tempo.
+**Goal**: Analisar o estado da arte em pesquisas de Banco de Dados de forma que seja possível caracterizar linhas guia elaboradas com a intenção de evoluir modelos físicos em pipelines de integração contínua.
 
-**Question**: Quais as técnicas, tecnologias, processos e abordagens que realizam a evolução de banco de dados?
+**Question**: 
+
+RQ1 - Que taxonomia geral pode ser derivada dos trabalhos que apresentam linhas guia para evolução de bancos de dados? Nosso objetivo é definirmos um vocabulário comum para o agrupamento dos trabalhos.
+
+RQ2 - Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que realizam a evolução de banco de dados? Nosso objetivo é mapear as propostas em três grupos distintos de contribuições, as focadas em práticas e técnicas que tipicamente podem envolver um conjunto de boas práticas, as focadas em tecnologias em ferramentas que suportam a evolução automática de dados e estruturas relacionas, e as que são linhas guia com passos bem definidos para a execução de atividades evolutivas de banco de dados.  
+
+RQ3 - Quais são as características de modelos de banco de dados consideradas durante o processo de evolução? Nosso objetivo é definir os atributos de qualidade avaliados pelos estudos, realizando assim uma análise de cobertura das necessidades para evolução de modelos físicos de bancos de dados em pipelines de integração contínua.
+
+RQ4 - Quais são os benefícios e os malefícios relatados pelos estudos? Dos estudos aplicados na prática, pretendemos investigar os que elencam os benefícios e também os efeitos colaterais da proposta de evolução quando aplicada em contextos de projetos de software.
 
 **Metric**: ?????
 
 ### Objetivos de Pesquisa
 |ID|Objetivo de Pesquisa|
 | ------------- | ------------- |
-|||
+|| |
 |||
 |||
 
