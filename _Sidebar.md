@@ -21,3 +21,4 @@ Contatos:
 * Yury Alencar: _yuryalencar19@gmail.com_
 * Fábio Basso: _fabiopbasso@gmail.com_
 * Elder Rodrigues: _eldermr@gmail.com_
+* Maicom Bernardino: _maicom.bernardino@gmail.com_
