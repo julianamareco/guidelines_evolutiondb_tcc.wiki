@@ -41,17 +41,23 @@ RQ5 - Quais as diferenças entre as propostas de evolução de banco de dados pr
 
 | Nome da Base| URL |
 | ------------- | ------------- |
-|||
+|ACM Digital Library|http://portal.acm.org|
+|EI Compendex|http://www.engineeringvillage.com|
+|IEE Digital Library|http://ieeexplore.ieee.org|
+|Science Direct|http://www.sciencedirect.com|
+|Scopus|http://www.scopus.com|
+|Springer Link|http://link.springer.com|
 
 ### Critério de Seleção
 
 |ID|Critério de Inclusão|
 |----------|---------|
-|||
+|CI01| Estudos direcionados a evolução de banco de dados|
 
 |ID|Critério de Exclusão|
 |----------|---------|
-|||
+|CE01| Estudos que escritos em outras linguagens além do inglês|
+|CE02| Estudos que não abordem assuntos relacionados a evolução de banco de dados|
 
 ### Estratégia de Pesquisa
 
