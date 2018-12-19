@@ -61,6 +61,10 @@ RQ5 - Quais as diferenças entre as propostas de evolução de banco de dados pr
 
 ### Estratégia de Pesquisa
 
+Um estudo de mapeamento sistemático da literatura de acordo com o seguinte protocolo:
+
+
+
 ## Formulário de Extração de Dados
 ***
 | Dados a Extrair | Descrição |
