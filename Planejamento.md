@@ -37,7 +37,7 @@ RQ5 - Quais as diferenças entre as propostas de evolução de banco de dados pr
 
 |String de Busca Base|
 |-------------------|
-||
+| (("database" OR "data base" OR "data-base" OR "schema") AND ("evolution" OR "evolutionary" OR "evolutive" OR "refactoring" OR "reengineering" OR "continuous deploy*" OR "continuous integration" OR "continuous deliver*" OR "continuous release" OR "continuous experiment*" ) AND ( "pipeline" OR "automation" OR "release engineering" OR "configuration management")) |
 
 | Nome da Base| URL |
 | ------------- | ------------- |
