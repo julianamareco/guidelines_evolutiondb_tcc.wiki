@@ -14,7 +14,7 @@ RQ2 - Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processo
 
 RQ3 - Quais são as características de modelos de banco de dados consideradas durante o processo de evolução? Nosso objetivo é definir os atributos de qualidade avaliados pelos estudos, realizando assim uma análise de cobertura das necessidades para evolução de modelos físicos de bancos de dados em pipelines de integração contínua.
 
-RQ4 - Quais são os benefícios e os malefícios relatados pelos estudos? Dos estudos aplicados na prática, pretendemos investigar os que elencam os benefícios e também os efeitos colaterais da proposta de evolução quando aplicada em contextos de projetos de software.
+RQ4 - Quais são os benefícios, malefícios e tendências relatadas pelos estudos? Dos estudos aplicados na prática, pretendemos investigar os que elencam os benefícios e também os efeitos colaterais da proposta de evolução quando aplicada em contextos de projetos de software.
 
 RQ5 - Quais as diferenças entre as propostas de evolução de banco de dados pré e pós o surgimento de entrega contínua/DevOps? Nosso objetivo é caracterizar as diferentes necessidades e consequentes soluções, relatando assim os gaps de pesquisa na área.
 
