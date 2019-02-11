@@ -3,7 +3,7 @@
 
 ## Título: Mapeamento sistemático sobre abordagens para evolução de banco de dados
 
-### Descrição: Busca-se elencar as principais práticas associadas com a evolução de modelos físicos de bancos de dados. 
+### Descrição: Busca-se elencar as principais práticas associadas com a evolução de modelos de bancos de dados. 
 
 ### Autores:
 
