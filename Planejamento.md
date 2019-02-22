@@ -20,13 +20,6 @@ RQ5 - Quais as diferenças entre as propostas de evolução de banco de dados pr
 
 **Metric**: Análise Estatística Descritiva
 
-### Objetivos de Pesquisa
-|ID|Objetivo de Pesquisa|
-| ------------- | ------------- |
-|| |
-|||
-|||
-
 ### String de Busca
 
 |Keywords | Sinônimos|
@@ -69,3 +62,15 @@ Um estudo de mapeamento sistemático da literatura de acordo com o seguinte prot
 ***
 | Dados a Extrair | Descrição |
 |-------|-------|
+|Título|String|
+|Autor(es)|String|
+|Ano|String|
+|O objetivo está claro?|String|
+|Quais são as práticas ou técnicas para realizar a evolução do banco de dados?|String|
+|Quais são as tecnologias ou ferramentas para realizar a evolução do banco de dados?|String|
+|Quais são os guidelines, processos ou abordagens para realizar a evolução do banco de dados?|String|
+|Características do modelo de dados|String|
+|Quais são os benefícios da proposta de evolução?|String|
+|Quais são as malefícios da proposta de evolução?|String|
+|Quais são as tendências da proposta de evolução?|String|
+|A evolução de banco de dados é pré ou pós o surgimento da entrega contínua ou DevOps?|String|
