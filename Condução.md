@@ -1,9 +1,14 @@
 ## Strings de Busca
 ***
 
-| Nome da Base| URL | String de Busca | Número de Estudos Retornados
-| ------------- | ------------- | ------------- | ------------- |
-|||||
+| Nome da Base|String de Busca | Número de Estudos Retornados
+| ------------- | ------------- | ------------- | 
+|ACM Digital Library|||
+|EI Compendex|||
+|IEEE Digital Library|||
+|Science Direct|||
+|Scopus|||
+|Springer Link|||
 
 ## Estudos Importados
 ***
