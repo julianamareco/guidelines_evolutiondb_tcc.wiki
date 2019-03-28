@@ -36,7 +36,7 @@ RQ5 - Quais as diferenças entre as propostas de evolução de banco de dados pr
 | ------------- | ------------- |
 |ACM Digital Library|http://portal.acm.org|
 |EI Compendex|http://www.engineeringvillage.com|
-|IEE Digital Library|http://ieeexplore.ieee.org|
+|IEEE Digital Library|http://ieeexplore.ieee.org|
 |Science Direct|http://www.sciencedirect.com|
 |Scopus|http://www.scopus.com|
 |Springer Link|http://link.springer.com|
