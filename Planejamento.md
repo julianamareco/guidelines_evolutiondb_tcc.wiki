@@ -1,4 +1,4 @@
-## Protocolo
+### Protocolo
 ***
 Em cenários modernos de desenvolvimento de software que incluem tarefas automatizadas em pipelines de integração contínua, a definição de procedimento para evolução de bancos de dados se torna obrigatória. Uma vez que SGBDs não proveem instruções para procedimentos de evolução de modelos físicos de banco de dados, cabe à equipe de desenvolvimento decidir quais estratégias para evolução adotar. Ou seja, a definição de procedimentos/sub-rotinas de evolução depende do know how dos desenvolvedores quanto à linhas guia, ferramentas e boas práticas que permitam a automação destas rotinas via scripts para pipelines de integração contínua. Neste sentido, a literatura da área carece de um mapeamento das propostas para a definição dos procedimentos de evolução de bancos de dados em contextos específicos de projetos de desenvolvimento de software.
 
@@ -25,8 +25,6 @@ Em cenários modernos de desenvolvimento de software que incluem tarefas automat
 
 Para realizar a pesquisa foram utilizadas bases de dados digitais que possuemmecanismos de buscas, que utilizam palavras-chave e que contêm estudos na área dacomputação. As bases de dados utilizadas foram: ACM Digital Library, EngineeringVillage (Compendex), IEEE Xplore, ScienceDirect4, SCOPUS e SpringerLink. Coma finalidade de definir a string de busca, utilizamos palavras-chave e sinônimos.
 
-##### Palavras-Chave e Sinônimos
-
 |Palavra-Chave| Sinônimos|
 |--------|-------|
 |Database|data base, data-base, datamodel, data model, schema|
@@ -47,7 +45,7 @@ A fim de transformá-los em umastring, foram utilizados operadores booleanos, o"
 |Scopus|http://www.scopus.com|
 |Springer Link|http://link.springer.com|
 
-### Critério de Seleção
+#### Critérios de Inclusão e Exclusão
 
 Uma das principais atividades durante o mapeamento é a definição dos Critériosde Inclusão (CIs) e dos Critérios de Exclusão (CEs). Esses critérios selecionam os es-tudos mais apropriados para que o número de artigos de retorno seja reduzido. Nestemapeamento definimos os seguintes CI e CE:
 
@@ -65,10 +63,34 @@ Uma das principais atividades durante o mapeamento é a definição dos Critéri
 
 Para responder ao critério CE3, foi utilizada a ferramentaGoogle Trends para identificar quais os tipos de bancos de dados mais utilizados atualmente. O objetivo desse critério de exclusão é limitar os tipos de banco apenas aos que estão em alta. Para isso,foi realizada uma comparação entre Banco de Dados Relacional, NoSQL, Banco de Dados Orientado a Objeto e Banco de Dados Distribuído relacionado a quantidade de busca nosúltimos cinco anos. Através dessa comparação foi possível observar que os tipos de bancode dados mais procurados são o Banco de Dados Relacional e o NoSQL. Também, que osBancos de Dados Orientados a Objetos e Banco de Dados Distribuídos são muito menosutilizados do que os outros dois anteriormente discutidos. Dessa forma, os dois menos usados foram excluídos devido a seu baixo uso serconstante comparado aos demais
 
+#### Critério de Qualidade
 
+O propósito dos Critérios de Qualidade (CQs) é verificar quais estudos contribuemmais com os propósitos e motivação dee mapeamento. Dessa forma, as notas geradaspelos critérios não são usadas para eliminar estudos. Definimos os seguintes CQ:
 
-## Formulário de Extração de Dados
+|ID|Descrição|
+|----|------|
+|CQ1| O estudo apresenta algum domínio de aplicação como alvo de práticas de evoluçãode banco de dados?|
+|CQ2| O estudo apresenta alguma prática/técnica, tecnologia/ferramenta,guideline/ processo/abordagem que são apresentadas para **realizar** a evolução de banco de dados?|
+|CQ3| O estudo apresenta prática/técnica, tecnologia/ferramenta,guideline/ processo/abordagem que **apoiam** a evolução de banco de dados?|
+|CQ4| O estudo apresenta quais são os benefícios, malefícios e tendências na parte deevolução de banco de dados?|
+|CQ5| O estudo apresenta uma evolução de banco de dados utilizando integração contínua?|
+
+#### Estratégia de Seleção
+
+A estratégia de seleção foi dividida em oito etapas, onde parte dela foi realizadapor dois pesquisadores. As etapas da estratégia, assim como os pesquisadores envolvidosnelas, são descritos a seguir:
+* **Etapa 1**: Base de dados e seleção inicial: asstringsforam geradas por meio daspalavras-chave e sinônimos. A partir delas foram encontrados os estudos em cada base.
+* **Etapa 2**: Eliminando duplicados: nesta etapa, dois pesquisadores trabalharamjuntos em uma pré-análise dos artigos a fim de eliminar artigos duplicados.
+* **Etapa 3**: Triagem de Título eAbstract: nesta etapa, dois pesquisadores realizarama leitura de título eabstractde cada estudo e aplicaram o critério de inclusão CI1 e oscritérios de exclusão CE1 e CE2.
+* **Etapa 4**: Triagem Inclusão e Exclusão: nesta etapa, um pesquisador realizou aleitura completa dos estudos aplicando os critérios de inclusão e exclusão, dando ênfaseaos critérios de exclusão CE3, CE4 e CE5.
+* **Etapa 5**: Aplicação Critérios de Qualidade: nesta etapa, um pesquisador realizoua leitura completa dos estudos aplicando os critérios de qualidade a fim derankearosestudos.
+* **Etapa 6**: Extração dos Dados: nesta etapa é realizada a extração de dados ba-seada nas questões de pesquisa utilizando um formulário de extração, apresentado naSubseção 3.1.8.
+* **Etapa 7**: Análise dos Dados: nesta etapa é realizada a análise dos dados coletadosatravés da extração de dados.
+
+### Formulário de Extração de Dados
 ***
+
+O formulário de extração é essencial para capturar os dados relevantes dos artigosselecionados, sendo elaborado de modo a ajudar a responder às questões de pesquisa.Dessa forma, os seguintes dados foram extraídos de cada estudo:
+
 | Dados a Extrair | Descrição |
 |-------|-------|
 |Título|String|
