@@ -2,7 +2,7 @@
 ***
 Em cenários modernos de desenvolvimento de software que incluem tarefas automatizadas em pipelines de integração contínua, a definição de procedimento para evolução de bancos de dados se torna obrigatória. Uma vez que SGBDs não proveem instruções para procedimentos de evolução de modelos físicos de banco de dados, cabe à equipe de desenvolvimento decidir quais estratégias para evolução adotar. Ou seja, a definição de procedimentos/sub-rotinas de evolução depende do know how dos desenvolvedores quanto à linhas guia, ferramentas e boas práticas que permitam a automação destas rotinas via scripts para pipelines de integração contínua. Neste sentido, a literatura da área carece de um mapeamento das propostas para a definição dos procedimentos de evolução de bancos de dados em contextos específicos de projetos de desenvolvimento de software.
 
-### Estrutura das Questões
+#### Estrutura das Questões (PICO)
 * **População**:Todo estado da arte que engloba tanto a academia quanto a indústria.
 
 * **Intervenção**:Evolução de banco de dados∙
@@ -11,27 +11,32 @@ Em cenários modernos de desenvolvimento de software que incluem tarefas automat
 
 * **Resultado**:Práticas/técnicas, tecnologias/ferramentas,guidelines/processos/abordagens
 
-### Questões de Pesquisa
-
-**QP1.** Quais são os domínios de aplicação dos projetos relatados como alvo de práticas de evolução de banco de dados?
-
-**QP2.** Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?
-
-**QP3.** Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados? 
-
-**QP4.** Quais são os benefícios, malefícios e tendências relatadas pelos estudos?
+#### Questões de Pesquisa
 
 
-### String de Busca
+|ID|Descrição
+|----------|-----|
+|**QP1.** | Quais são os domínios de aplicação dos projetos relatados como alvo de práticas de evolução de banco de dados?|
+|**QP2.** |Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|
+|**QP3.** |Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados? |
+|**QP4.**| Quais são os benefícios, malefícios e tendências relatadas pelos estudos?|
 
-|Keywords | Sinônimos|
+#### Estratégia de Pesquisa
+
+Para realizar a pesquisa foram utilizadas bases de dados digitais que possuemmecanismos de buscas, que utilizam palavras-chave e que contêm estudos na área dacomputação. As bases de dados utilizadas foram: ACM Digital Library, EngineeringVillage (Compendex), IEEE Xplore, ScienceDirect4, SCOPUS e SpringerLink. Coma finalidade de definir a string de busca, utilizamos palavras-chave e sinônimos.
+
+##### Palavras-Chave e Sinônimos
+
+|Palavra-Chave| Sinônimos|
 |--------|-------|
-|Database|data model, data base, data-base, schema|
-|Evolution|evolutionary, evolutive, refactoring, reengineering, continuous deploy, continuous integration, continuous deliver, continuous release, continuous experiment|
+|Database|data base, data-base, datamodel, data model, schema|
+|Evolution|evolutionary, evolutive, reengineering, refactoring|
 
-|String de Busca Base|
+A fim de transformá-los em umastring, foram utilizados operadores booleanos, o"OR" para reunir os sinônimos e o "AND" associar as palavras-chave. Entretanto, a string construída não pode ser usada em todas asbases de dados da mesma forma, pois cada base de dados possui uma maneira específicade lidar com as palavras-chave e sinônimos.  Nesse sentido, foram adotados métodosespecíficos para construirstringsde buscas equivalentes para cada base de dados. 
+
+|String de Busca|
 |-------------------|
-| (("automation" OR "configuration management" OR "pipeline" OR "release engineering") AND ("database" OR "data base" OR "data-base" OR "data model" OR "schema") AND ("evolution" OR "continuous delivery" OR "continuous deployment" OR "continuous experiment" OR "continuous integration" OR "continuous release" OR "evolutionary" OR "evolutive" OR "reengineering" OR "refactoring")) |
+| (database OR "data base" OR" data-base" OR datamodel OR "data model" OR schema) AND (evolution OR evolutionary OR evolutive OR reengineering OR refactoring) |
 
 | Nome da Base| URL |
 | ------------- | ------------- |
@@ -44,18 +49,21 @@ Em cenários modernos de desenvolvimento de software que incluem tarefas automat
 
 ### Critério de Seleção
 
+Uma das principais atividades durante o mapeamento é a definição dos Critériosde Inclusão (CIs) e dos Critérios de Exclusão (CEs). Esses critérios selecionam os es-tudos mais apropriados para que o número de artigos de retorno seja reduzido. Nestemapeamento definimos os seguintes CI e CE:
+
 |ID|Critério de Inclusão|
 |----------|---------|
 |CI01| Estudos direcionados a evolução de banco de dados|
 
 |ID|Critério de Exclusão|
 |----------|---------|
-|CE01| Estudos que escritos em outras linguagens além do inglês|
-|CE02| Estudos que não abordem assuntos relacionados a evolução de banco de dados|
+|CE1| Estudos que não são escritos em inglês|
+|CE2| Estudos que não abordam evolução de banco de dados|
+|CE3| Estudos que não abordam bancos de dados atuais|
+|CE4| Estudos sobre evolução tecnológica|
+|CE5| Estudos que não apresentam práticas/técnicas, tecnologias/ferramentas,guidelines/processos/abordagens para realizar ou apoiar a evolução de banco de dados
 
-### Estratégia de Pesquisa
-
-Um estudo de mapeamento sistemático da literatura de acordo com o seguinte protocolo:
+Para responder ao critério CE3, foi utilizada a ferramentaGoogle Trends para identificar quais os tipos de bancos de dados mais utilizados atualmente. O objetivo desse critério de exclusão é limitar os tipos de banco apenas aos que estão em alta. Para isso,foi realizada uma comparação entre Banco de Dados Relacional, NoSQL, Banco de Dados Orientado a Objeto e Banco de Dados Distribuído relacionado a quantidade de busca nosúltimos cinco anos. Através dessa comparação foi possível observar que os tipos de bancode dados mais procurados são o Banco de Dados Relacional e o NoSQL. Também, que osBancos de Dados Orientados a Objetos e Banco de Dados Distribuídos são muito menosutilizados do que os outros dois anteriormente discutidos. Dessa forma, os dois menos usados foram excluídos devido a seu baixo uso serconstante comparado aos demais
 
 
 
