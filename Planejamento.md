@@ -2,6 +2,15 @@
 ***
 Em cenários modernos de desenvolvimento de software que incluem tarefas automatizadas em pipelines de integração contínua, a definição de procedimento para evolução de bancos de dados se torna obrigatória. Uma vez que SGBDs não proveem instruções para procedimentos de evolução de modelos físicos de banco de dados, cabe à equipe de desenvolvimento decidir quais estratégias para evolução adotar. Ou seja, a definição de procedimentos/sub-rotinas de evolução depende do know how dos desenvolvedores quanto à linhas guia, ferramentas e boas práticas que permitam a automação destas rotinas via scripts para pipelines de integração contínua. Neste sentido, a literatura da área carece de um mapeamento das propostas para a definição dos procedimentos de evolução de bancos de dados em contextos específicos de projetos de desenvolvimento de software.
 
+### Estrutura das Questões
+* **População**:Todo estado da arte que engloba tanto a academia quanto a indústria.
+
+* **Intervenção**:Evolução de banco de dados∙
+
+* **Contexto**:Todos os contextos do segmento acadêmico e industrial.
+
+* **Resultado**:Práticas/técnicas, tecnologias/ferramentas,guidelines/processos/abordagens
+
 ### Questões de Pesquisa
 
 **QP1.** Quais são os domínios de aplicação dos projetos relatados como alvo de práticas de evolução de banco de dados?
@@ -19,7 +28,6 @@ Em cenários modernos de desenvolvimento de software que incluem tarefas automat
 |--------|-------|
 |Database|data model, data base, data-base, schema|
 |Evolution|evolutionary, evolutive, refactoring, reengineering, continuous deploy, continuous integration, continuous deliver, continuous release, continuous experiment|
-|Automation|pipeline, release engineering, configuration management|
 
 |String de Busca Base|
 |-------------------|
