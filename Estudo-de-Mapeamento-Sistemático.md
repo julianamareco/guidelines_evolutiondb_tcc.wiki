@@ -11,4 +11,3 @@
 * [Yury Alencar Lima](http://lattes.cnpq.br/2312137409142553)
 * [Fábio Paulo Basso](http://lattes.cnpq.br/6653688230110966)
 * [Elder de Macedo Rodrigues](http://lattes.cnpq.br/5733269259864085)
-* [Maicon Bernardino da Silveira](http://lattes.cnpq.br/0523166822363498)
