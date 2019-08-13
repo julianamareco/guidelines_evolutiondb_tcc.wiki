@@ -61,7 +61,9 @@ Uma das principais atividades durante o mapeamento é a definição dos Critéri
 |CE4| Estudos sobre evolução tecnológica|
 |CE5| Estudos que não apresentam práticas/técnicas, tecnologias/ferramentas,guidelines/processos/abordagens para realizar ou apoiar a evolução de banco de dados
 
-Para responder ao critério CE3, foi utilizada a ferramentaGoogle Trends para identificar quais os tipos de bancos de dados mais utilizados atualmente. O objetivo desse critério de exclusão é limitar os tipos de banco apenas aos que estão em alta. Para isso,foi realizada uma comparação entre Banco de Dados Relacional, NoSQL, Banco de Dados Orientado a Objeto e Banco de Dados Distribuído relacionado a quantidade de busca nosúltimos cinco anos. Através dessa comparação foi possível observar que os tipos de bancode dados mais procurados são o Banco de Dados Relacional e o NoSQL. Também, que osBancos de Dados Orientados a Objetos e Banco de Dados Distribuídos são muito menosutilizados do que os outros dois anteriormente discutidos. Dessa forma, os dois menos usados foram excluídos devido a seu baixo uso serconstante comparado aos demais
+Para responder ao critério CE3, foi utilizada a ferramentaGoogle Trends para identificar quais os tipos de bancos de dados mais utilizados atualmente. O objetivo desse critério de exclusão é limitar os tipos de banco apenas aos que estão em alta. Para isso,foi realizada uma comparação entre Banco de Dados Relacional, NoSQL, Banco de Dados Orientado a Objeto e Banco de Dados Distribuído relacionado a quantidade de busca nosúltimos cinco anos. Através dessa comparação foi possível observar que os tipos de bancode dados mais procurados são o Banco de Dados Relacional e o NoSQL. Também, que osBancos de Dados Orientados a Objetos e Banco de Dados Distribuídos são muito menosutilizados do que os outros dois anteriormente discutidos. Dessa forma, os dois menos usados foram excluídos devido a seu baixo uso serconstante comparado aos demais.
+
+![](https://github.com/julianamareco/guidelines_evolutiondb_tcc/blob/SMS/Imagens/googletrends.png)
 
 #### Critério de Qualidade
 
@@ -74,6 +76,7 @@ O propósito dos Critérios de Qualidade (CQs) é verificar quais estudos contri
 |CQ3| O estudo apresenta prática/técnica, tecnologia/ferramenta,guideline/ processo/abordagem que **apoiam** a evolução de banco de dados?|
 |CQ4| O estudo apresenta quais são os benefícios, malefícios e tendências na parte deevolução de banco de dados?|
 |CQ5| O estudo apresenta uma evolução de banco de dados utilizando integração contínua?|
+
 
 #### Estratégia de Seleção
 
