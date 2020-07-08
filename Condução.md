@@ -28,102 +28,99 @@
 
 ## Estudos Selecionados
 ***
-
-| ID | Título | Autor| Ano|
-| -- | ----- | ------ | ---- |
-| A01 | | |
-| A02 | | |
-| A03 | | |
-| A04 | | |
-| A05 | | |
-| A06 | | |
-| A07 | | |
-| A08 | | |
-| A09 | | |
-| A10 | | |
-| A11 | | |
-| A12 | | |
-| A13 | | |
-| A14 | | |
-| A15 | | |
-| A16 | | |
-| A17 | | |
-| A18 | | |
-| A19 | | |
-| A20 | | |
-| A21 | | |
-| A22 | | |
-| A23 | | |
-| A24 | | |
-| A25 | | |
-| A26 | | |
-| A27 | | |
-| A28 | | |
-| A29 | | |
-| A30 | | |
-| A31 | | |
-| A32 | | |
-| A33 | | |
-| A34 | | |
-| A35 | | |
-| A36 | | |
-| A37 | | |
-| A38 | | |
-| A39 | | |
-| A40 | | |
-| A41 | | |
-| A42 | | |
-| A43 | | |
-| A44 | | |
-| A45 | | |
-| A46 | | |
-| A47 | | |
-| A48 | | |
-| A49 | | |
-| A50 | | |
-| A51 | | |
-| A52 | | |
-| A53 | | |
-| A54 | | |
-| A55 | | |
-| A56 | | |
-| A57 | | |
-| A58 | | |
-| A59 | | |
-| A60 | | |
-| A61 | | |
-| A62 | | |
-| A63 | | |
-| A64 | | |
-| A65 | | |
-| A66 | | |
-| A67 | | |
-| A68 | | |
-| A69 | | |
-| A70 | | |
-| A71 | | |
-| A72 | | |
-| A73 | | |
-| A74 | | |
-| A75 | | |
-| A76 | | |
-| A77 | | |
-| A78 | | |
-| A79 | | |
-| A80 | | |
-| A81 | | |
-| A82 | | |
-| A83 | | |
-| A84 | | |
-| A85 | | |
-| A86 | | |
-| A87 | | |
-| A88 | | |
-| A89 | | |
-| A90 | | |
-| A91 | | |
-
-
+| ID  | Título                                                                                                                        | Autor\(es\)                                                                                                                        | Ano  |
+|-----|-------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------|
+| A01 | A conceptual approach to database applications evolution                                                                      | "Cleve, A\. and Brogneaux, A\.\-F\. and Hainaut, J\.\-L\."                                                                         | 2010 |
+| A02 | A controllable Prolog database system                                                                                         | N\. \{Minsky\} and D\. \{Rozenshtein\} and J\. \{Chomicki\}                                                                        | 1986 |
+| A03 | A decision support system for database evolution using data model independent architecture                                    | Cheng Hsu                                                                                                                          | 1986 |
+| A04 | A framework for knowledge discovery and evolution in databases                                                                | J\. P\. \{Yoon\} and L\. \{Kerschberg\}                                                                                            | 1993 |
+| A05 | A logic framework to support database refactoring                                                                             | "Chang, Shi\-Kuo and Deufemia, Vincenzo and Polese, Giuseppe and Vacca, Mario"                                                     | 2007 |
+| A06 | A Model for Compound Type Changes Encountered in Schema Evolution                                                             | "Lerner, Barbara Staudt"                                                                                                           | 2000 |
+| A07 | A model for schema evolution in temporal relational databases                                                                 | M\. R\. \{Scalas\} and A\. \{Cappelli\} and C\. \{De Castro\}                                                                      | 1993 |
+| A08 | A taxonomy of changes in schema evolution                                                                                     | N\. \{Masood\} and N\. \{Andleeb\}                                                                                                 | 2014 |
+| A09 | A transparent approach for database schema evolution using view mechanism                                                     | "Xue, J\. and Shen, D\. and Nie, T\. and Kou, Y\. and Yu, G\."                                                                     | 2012 |
+| A10 | A unit test approach for database schema evolution                                                                            | "Grolinger, K\. and Capretz, M\.A\.M\."                                                                                            | 2011 |
+| A11 | A workflow for database refactoring                                                                                           | "Domingues, M\.B\.P\. and de Almeida, J\.R\. and Costa, W\.F\. and Mauro Saraiva, A\."                                             | 2014 |
+| A12 | Accommodating instance heterogeneities in database integration                                                                | "Lim, E\.\-P\. and Chiang, R\.H\.L\."                                                                                              | 2004 |
+| A13 | Adaptive query formulation to handle database evolution                                                                       | "Papastefanatos, G\. and Vassiliadis, P\. and Vassiliou, Y\."                                                                      | 2006 |
+| A14 | An adapter\-based approach to co\-evolve generated SQL in model\-to\-text transformations                                     | "García, J\. and Dìaz, O\. and Cabot, J\."                                                                                         | 2014 |
+| A15 | An architecture for managing database evolution                                                                               | "Domínguez, E\. and Lloret, J\. and Zapata, M\.A\."                                                                                | 2003 |
+| A16 | An entity\-relationship approach to schema evolution                                                                          | C\. T\. \{Liu\} and S\. K\. \{Chang\} and P\. K\. \{Chrysanthis\}                                                                  | 1993 |
+| A17 | Application and relational database co\-refactoring                                                                           | "Macek, O\. and Richta, K\."                                                                                                       | 2014 |
+| A18 | "Automated co\-evolution of conceptual models, physical databases, and mappings"                                              | "Terwilliger, J\.F\. and Bernstein, P\.A\. and Unnithan, A\."                                                                      | 2010 |
+| A19 | Automatic adaptation of software applications to database evolution by graph differencing and AOP\-based dynamic patching     | "Song, Y\. and Peng, X\. and Xing, Z\. and Zhao, W\."                                                                              | 2012 |
+| A20 | Automating database schema evolution in information system upgrades                                                           | "Curino, C\. and Moon, H\.J\. and Zaniolo, C\."                                                                                    | 2009 |
+| A21 | Automating the database schema evolution process                                                                              | "Curino, Carlo and Moon, Hyun Jin and Deutsch, Alin and Zaniolo, Carlo"                                                            | 2013 |
+| A22 | AutonomousDB: A tool for autonomic propagation of schema updates in heterogeneous multi\-database environments                | "Moraes, Arlei Calazans and Salgado, Ana Carolina and Tedesco, Patricia Azevedo"                                                   | 2009 |
+| A23 | Axiomatization of the evolution of XML database schema                                                                        | "Coox, S\.V\."                                                                                                                     | 2003 |
+| A24 | Beyond database schema evolution                                                                                              | "Yannakoudakis, E\.J\. and Diamantis, I\.K\."                                                                                      | 2008 |
+| A25 | Cleager: Eager schema evolution in NoSQL document stores                                                                      | "Scherzinger, Stefanie and Klettke, Meike and Storl, Uta"                                                                          | 2015 |
+| A26 | CoDEL  A relationally complete language for database evolution                                                                | "Herrmann, Kai and Voigt, Hannes and Behrend, Andreas and Lehner, Wolfgang"                                                        | 2015 |
+| A27 | CODS: Evolving data efficiently and scalably in column oriented databases                                                     | "Liu, Z\. and Natarajan, S\. and He, B\. and Hsiao, H\.\-I\. and Chen, Y\."                                                        | 2010 |
+| A28 | Continuous deployment and schema evolution in SQL databases                                                                   | "De Jong, M\. and Van Deursen, A\."                                                                                                | 2015 |
+| A29 | ControVol: A framework for controlled schema evolution in NoSQL application development                                       | "Scherzinger, S\. and Cerqueus, T\. and De Almeida, E\.C\."                                                                        | 2015 |
+| A30 | DAHLIA: A visual analyzer of database schema evolution                                                                        | "Meurice, L\. and Cleve, A\."                                                                                                      | 2014 |
+| A31 | Data schema design as a schema evolution process                                                                              | "Proper, H\.A\."                                                                                                                   | 1997 |
+| A32 | Database evolution for software product lines                                                                                 | "Herrmann, Kai and Reimann, Jan and Voigt, Hannes and Demuth, Birgit and Fromm, Stefan and Stelzmann, Robert and Lehner, Wolfgang" | 2015 |
+| A33 | Database evolution: the \{DB\}\-\{MAIN\} approach                                                                             | "Hainaut, J\. \-L\. and Englebert, V\. and Henrard, J\. and Hick, J\. \-M\. and Roland, D\."                                       | 1994 |
+| A34 | Database reverse engineering based on meta\-models                                                                            | "Ristić, Sonja and Aleksić, Slavica and Čeliković, Milan and Dimitrieski, Vladimir and Luković, Ivan"                              | 2014 |
+| A35 | Database schema evolution through the specification and maintenance of changes on entities and relationships                  | "Liu, Chien\-Tsai and Chrysanthis, Panos K\. and Chang, Shi\-Kuo"                                                                  | 1994 |
+| A36 | Database schema evolution using ever diagrams                                                                                 | "Liu, C\.T\. and Chang, S\.K\. and Chrysanthis, P\.K\."                                                                            | 1994 |
+| A37 | Design and implementation of database schema evolution for service continuity of web\-based internet applications             | "Chen, Yi\-Chang and Jeng, Jeu\-Yih and Huang, Teh\-Sheng and Lin, Phone"                                                          | 2012 |
+| A38 | Detecting and Preventing Program Inconsistencies under Database Schema Evolution                                              | "Meurice, Loup and Nagy, Csaba and Cleve, Anthony"                                                                                 | 2016 |
+| A39 | Domain\-knowledge\-guided schema evolution for accounting database systems                                                    | "Chen, Jia\-Lin and McLeod, Dennis and O'Leary, Daniel"                                                                            | 1995 |
+| A40 | Evolutionary database design: Enhancing data abstraction through database modularization to achieve graceful schema evolution | "Guedes, Gustavo Bartz and Baioco, Gisele Busichia and de Oliveira Moraes, Regina Lucia"                                           | 2016 |
+| A41 | Experiences with EDO: An evolutionary database optimizer                                                                      | "van Bommel, P\."                                                                                                                  | 1994 |
+| A42 | Extending a view mechanism to support schema evolution in federated database systems                                          | "Bellahsene, Zohra"                                                                                                                | 1997 |
+| A43 | Graceful database schema evolution: The PRISM workbench                                                                       | "Curino, Carlo A\. and Moon, Hyun J\. and Zaniolo, Carlo"                                                                          | 2008 |
+| A44 | Growing up with stability: How open\-source relational databases evolve                                                       | "Skoulis, I\. and Vassiliadis, P\. and Zarras, A\.V\."                                                                             | 2015 |
+| A45 | Hecataeus: A what\-if analysis tool for database schema evolution                                                             | "Papastefanatos, G\. and Anagnostou, F\. and Vassiliou, Y\. and Vassiliadis, P\."                                                  | 2008 |
+| A46 | HECATAEUS: Regulating schema evolution                                                                                        | "Papastefanatos, George and Vassiliadis, Panos and Simitsis, Alkis and Vassiliou, Yannis"                                          | 2010 |
+| A47 | Language extensions for the automation of database schema evolution                                                           | "Papastefanatos, G\. and Vassiliadis, P\. and Simitsis, A\. and Aggistalis, K\. and Pechlivani, F\. and Vassiliou, Y\."            | 2008 |
+| A48 | Lossless conditional schema evolution                                                                                         | "Jensen, Ole G\. and Bohlen, Michael H\."                                                                                          | 2004 |
+| A49 | Management Of Schema Evolution In Databases                                                                                   | "Andany, José and Léonard, Michel and Palisser, Carole"                                                                            | 1991 |
+| A50 | Managing and Querying Transaction\-time Databases Under Schema Evolution                                                      | "Moon, Hyun J\. and Curino, Carlo A\. and Deutsch, Alin and Hou, Chien\-Yi and Zaniolo, Carlo"                                     | 2008 |
+| A51 | Managing the evolution and customization of database schemas in information system ecosystems                                 | "Brummermann, H\. and Keunecke, M\. and Schmid, K\."                                                                               | 2013 |
+| A52 | Managing the history of metadata in support for DB archiving and schema evolution                                             | "Curino, Carlo A\. and Moon, Hyun J\. and Zaniolo, Carlo"                                                                          | 2008 |
+| A53 | MeDEA: A database evolution architecture with traceability                                                                    | Eladio Domínguez and Jorge Lloret and Ángel L\. Rubio and María A\. Zapata                                                         | 2008 |
+| A54 | Metadata to support data warehouse evolution                                                                                  | "Solodovnikova, D\."                                                                                                               | 2009 |
+| A55 | Model\-Driven reengineering of database                                                                                       | "Wang, Hanzhe and Shen, Beijun and Chen, Cheng"                                                                                    | 2009 |
+| A56 | "Model\-driven, view\-based evolution of relational databases"                                                                | "Domínguez, E\. and Lloret, J\. and Rubio, Á\.L\. and Zapata, M\.A\."                                                              | 2008 |
+| A57 | Modeling data warehouse schema evolution over extended hierarchy semantics                                                    | "Banerjee, S\. and Davis, K\.C\."                                                                                                  | 2009 |
+| A58 | Models@run\.time for object\-relational mapping supporting schema evolution                                                   | "Gotz, Sebastian and Kuhn, Thomas"                                                                                                 | 2015 |
+| A59 | Multidimensional schema evolution: Integrating new OLAP requirements                                                          | "Neji, Mohamed and Nabli, Ahlem and Feki, Jamel and Gargouri, Faiez"                                                               | 2006 |
+| A60 | Multitemporal conditional schema evolution                                                                                    | "Jensen, O\.G\. and Böhlen, M\.H\."                                                                                                | 2004 |
+| A61 | NoSQL schema evolution and big data migration at scale                                                                        | "Klettke, M\. and Storl, U\. and Shenavai, M\. and Scherzinger, S\."                                                               | 2016 |
+| A62 | Preserving XML queries during schema evolution                                                                                | "Moro, Mirella M\. and Malaika, Susan and Lim, Lipyeow"                                                                            | 2007 |
+| A63 | PRIMA: Archiving and querying historical data with evolving schemas                                                           | "Moon, H\.J\. and Curinoy, C\.A\. and Ham, M\. and Zaniolo, C\."                                                                   | 2009 |
+| A64 | Requirements ontology and multi\-representation strategy for database schema evolution                                        | "Bounif, Hassina and Spaccapietra, Stefano and Pottinger, Rachel"                                                                  | 2007 |
+| A65 | Robust and simple database evolution                                                                                          | "Herrmann, K\. and Voigt, H\. and Rausch, J\. and Behrend, A\. and Lehner, W\."                                                    | 2018 |
+| A66 | Schema \{Evolution\} in \{Data\} \{Warehouses\}                                                                               | "Bellahsene, Zohra"                                                                                                                | 2002 |
+| A67 | Schema evolution and gravitation to rigidity: A tale of calmness in the lives of structured data                              | "Vassiliadis, P\."                                                                                                                 | 2017 |
+| A68 | Schema evolution for databases and data warehouses                                                                            | "Manousis, Petros and Vassiliadis, Panos and Zarras, Apostolos and Papastefanatos, George"                                         | 2016 |
+| A69 | Schema evolution for object\-based accounting database systems                                                                | "Chen, Jia \-Lin and McLeod, Dennis and O'Leary, Daniel"                                                                           | 1994 |
+| A70 | Schema evolution in data warehousing environments a schema transformation\-based approach                                     | "Fan, H\. and Poulovassilis, A\."                                                                                                  | 2004 |
+| A71 | Schema evolution via multi\-version metadata in SaaS                                                                          | "Wu, Shengqi and Zhang, Shidong and Kong, Lanju"                                                                                   | 2012 |
+| A72 | Schema repository for database schema evolution                                                                               | "Bounif, Hassina and Pottinger, Rachel"                                                                                            | 2006 |
+| A73 | Self\-healing data exchange process under evolving schemas: A new mapping adaptation approach based on self\-optimization     | "Assoudi, H\. and Lounis, H\."                                                                                                     | 2011 |
+| A74 | SQL/SE: A Query Language Extension for Databases Supporting Schema Evolution                                                  | "Roddick, J\.F\."                                                                                                                  | 1992 |
+| A75 | Strategy for database application evolution: The DB\-MAIN approach                                                            | "Hick, Jean\-Marc and Hainaut, Jean\-Luc"                                                                                          | 2003 |
+| A76 | Support for schema evolution in data stream management systems                                                                | "Terwilliger, J\.F\. and Ferńandez\-Moctezuma, R\.J\. and Delcambre, L\.M\.L\. and Maier, D\."                                     | 2010 |
+| A77 | Supporting database evolution: Using ontologies matching                                                                      | "Lammari, N\. and Akoka, J\. and Comyn\-Wattiau, I\."                                                                              | 2003 |
+| A78 | Supporting schema evolution in schema\-less NoSQL data stores                                                                 | L\. \{Meurice\} and A\. \{Cleve\}                                                                                                  | 2017 |
+| A79 | Synchronization of queries and views upon schema evolutions: A survey                                                         | "Caruccio, L\. and Polese, G\. and Tortora, G\."                                                                                   | 2016 |
+| A80 | The PRISM workwench: Database schema evolution without tears                                                                  | "Curino, C\.A\. and Moon, H\.J\. and Ham, M\.W\. and Zaniolo, C\."                                                                 | 2009 |
+| A81 | The schema evolution and data migration framework of the environmental mass database IMIS                                     | D\. \{Draheim\} and M\. \{Horn\} and I\. \{Schulz\}                                                                                | 2004 |
+| A82 | Three levels of reuse for supporting the evolution of database schemas                                                        | "Castelli, D\."                                                                                                                    | 1999 |
+| A83 | Toward a database refactoring support tool                                                                                    | "Hamaji, Kohei and Nakamoto, Yukikazu"                                                                                             | 2016 |
+| A84 | Towards an efficient and effective framework for the evolution of scientific databases                                        | "Schuler, Robert E\. and Kesselman, Carl"                                                                                          | 2018 |
+| A85 | Transaction\-based specification of database evolution                                                                        | "Baekgaard, L\."                                                                                                                   | 1997 |
+| A86 | Understanding database schema evolution: A case study                                                                         | "Cleve, A\. and Gobert, M\. and Meurice, L\. and Maes, J\. and Weber, J\."                                                         | 2015 |
+| A87 | Understanding schema evolution as a basis for database reengineering                                                          | "Gobert, Maxime and Maes, Jerome and Cleve, Anthony and Weber, Jens"                                                               | 2013 |
+| A88 | Update rewriting and integrity constraint maintenance in a schema evolution support system: PRISM\+\+                         | "Curino, C\.A\. and Moon, H\.J\. and Deutsch, A\. and Zaniolo, C\."                                                                | 2010 |
+| A89 | VESEL: Visual exploration of schema evolution using provenance queries                                                        | "Athinaiou, C\. and Kondylakis, H\."                                                                                               | 2019 |
+| A90 | Worry\-free database upgrades: Automated model\-driven evolution of schemas and complex mappings                              | "Terwilliger, James F\. and Bernstein, Philip A\. and Unnithan, Adi"                                                               | 2010 |
+| A91 | Zero\-downtime SQL database schema evolution for continuous deployment                                                        | "De Jong, M\. and Van Deursen, A\. and Cleve, A\."                                                                                 | 2017 |
 
 
 ## Extração de Dados
