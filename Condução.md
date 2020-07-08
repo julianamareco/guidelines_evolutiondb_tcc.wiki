@@ -16,6 +16,16 @@
 ## Estudos Importados
 ***
 
+| Nome da Base | Estudos Importados |
+| ------ | ---------------- |
+| ACM Digital Library | 1175|
+| EI Compendex | 696 |
+| IEEE Digital Library | 286 |
+| Science Direct | 575 |
+| Scopus | 993 |
+| Springer Link | 957 |
+
+
 ## Estudos Selecionados
 ***
 
