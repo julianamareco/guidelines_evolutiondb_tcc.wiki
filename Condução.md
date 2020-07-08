@@ -122,6 +122,8 @@
 | A90 | Worry\-free database upgrades: Automated model\-driven evolution of schemas and complex mappings                              | "Terwilliger, James F\. and Bernstein, Philip A\. and Unnithan, Adi"                                                               | 2010 |
 | A91 | Zero\-downtime SQL database schema evolution for continuous deployment                                                        | "De Jong, M\. and Van Deursen, A\. and Cleve, A\."                                                                                 | 2017 |
 
+## Avaliação da Qualidade
+***
 
 ## Extração de Dados
 ***
