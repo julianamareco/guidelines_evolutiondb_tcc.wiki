@@ -89,6 +89,25 @@ A estratégia de seleção foi dividida em oito etapas, onde parte dela foi real
 * **Etapa 6**: Extração dos Dados: nesta etapa é realizada a extração de dados ba-seada nas questões de pesquisa utilizando um formulário de extração, apresentado naSubseção 3.1.8.
 * **Etapa 7**: Análise dos Dados: nesta etapa é realizada a análise dos dados coletadosatravés da extração de dados.
 
+### Checklist de Avaliação de Qualidade
+***
+
+#### Questões
+| ID | Avaliação de Qualidade |
+| ------------- | ------------- |
+| AQ01 | O estudo apresenta algum domínio de aplicação como alvo de práticas de evolução de banco de dados? |
+| AQ02 | O estudo apresenta alguma práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? |
+| AQ03 | O estudo apresenta alguma práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?|
+| AQ04 | O estudo apresenta quais são os benefícios, malefícios e tendências na parte de evolução de banco de dados?|
+| AQ05 | O estudo apresenta uma evolução de banco de dados utilizando integração contínua?|
+
+#### Respostas
+| Descrição | Peso |
+| ------------- | ------------- |
+| Sim | 1.0 |
+| Parcial| 0.5 |
+| Não| 0.0 |
+
 ### Formulário de Extração de Dados
 ***
 
