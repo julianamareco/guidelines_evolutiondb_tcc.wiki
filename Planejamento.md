@@ -99,12 +99,11 @@ O formulário de extração é essencial para capturar os dados relevantes dos a
 |Título|String|
 |Autor(es)|String|
 |Ano|String|
-|O objetivo está claro?|String|
-|Quais são as práticas ou técnicas para realizar a evolução do banco de dados?|String|
-|Quais são as tecnologias ou ferramentas para realizar a evolução do banco de dados?|String|
-|Quais são os guidelines, processos ou abordagens para realizar a evolução do banco de dados?|String|
-|Características do modelo de dados|String|
+|O objetivo está claro?|Select|
+|Este estudo aborda|Select|
+|Qual o domínio de aplicação alvo das práticas de evolução de banco de dados?|String|
+|Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|String|
+|Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?|String|
 |Quais são os benefícios da proposta de evolução?|String|
 |Quais são as malefícios da proposta de evolução?|String|
 |Quais são as tendências da proposta de evolução?|String|
-|A evolução de banco de dados é pré ou pós o surgimento da entrega contínua ou DevOps?|String|
