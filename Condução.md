@@ -223,6 +223,5 @@
 ## Extração de Dados
 ***
 
-
 ## Análise de Dados
 ***
