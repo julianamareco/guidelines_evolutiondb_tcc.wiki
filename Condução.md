@@ -239,186 +239,245 @@
 | Quais são os benefícios da proposta de evolução?                                                                                                      | A abordagem não está limitada ao SGBD relacional\. Ele pode ser usado para integrar outros gerenciadores de dados em um modelo de dados abstrato exclusivo\. Em comparação com os middlewares atuais do Object / Relational Mapping \(ORM\), a abordagem proposta mantém automaticamente a consistência entre os esquemas lógicos \(por exemplo, relacionais\) e externos\. Devido à simplicidade da API do modelo de dados, a criação de objetos abstratos de nível superior no esquema conceitual é fácil e confiável\. A programação com a API conceitual é mais fácil do que com o JDBC\. Em particular, com base em uma interface de consulta estática, o código\-fonte é mais expressivo e fácil de manter\. Além disso, permite a detecção de erros estáticos \(em particular inconsistências entre esquemas lógicos e externos\) em tempo de compilação\. |
 | Quais são as malefícios da proposta de evolução?                                                                                                      | Este estudo não apresentou os malefícios do uso da abordagem\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | Quais são as tendências da proposta de evolução?                                                                                                      | Realizar avaliações de Usabilidade e a Escalabilidades na abordagem\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-
+------------------------------------
 **A02 - A controllable Prolog database system**
 
+| Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Título                                                                                                                                                | A controllable Prolog database system                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Autor\(es\)                                                                                                                                           | N\. Minsky, D\. Rozenshtein and J\. Chomicki                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Ano                                                                                                                                                   | 1986                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Qual conferência/anal o artigo foi publicado?                                                                                                         | 1986 IEEE Second International Conference on Data Engineering                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| O objetivo está claro?                                                                                                                                | Sim                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Esse estudo aborda                                                                                                                                    | Evolução de Banco de Dados                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           | Sistema de banco de dados                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? | O estudo apresenta uma abordagem baseada na linguagem Prolog com o objetivo de adicionar restrições no banco de dados através da criação de um modelo\. Eles definem um sistema de banco como um quadruplo \(D, P, F, R\), sendo D o banco de dados, P o conjunto de pessoas de pessoas que interagem com ele, F é um conjunto de frames e R um conjunto de restrições de D e P\.                                                                                                                                                            |
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?                        | Os autores escolheram basear seu modelo no Prolog\. Nossas razões para isso são duplas\. Primeiro, o Prolog fornece um formalismo elegante e geral para expressar as idéias e um veículo conveniente para testá\-las\. Em segundo lugar, acreditam que a abordagem pode ser usada para aprimorar muitas das tentativas atuais de usar o Prolog no contexto de bancos de dados\. Devido ao espaço o estudo não detalhou totalmente as abordagens utilizadas e suas possíveis utilizações como, por exemplo, a utilzação em outra tecnologia\. |
+| Quais são os benefícios da proposta de evolução?                                                                                                      | Os autores destacaram três benefícios da ferramenta: a unificação fornecida pelo modelo que resulta em considerável parcimônia conceitual, a capacidade de formalizar e aplicar uma ampla gama de políticas gerenciais podendo aumentar a confiabilidade dos sistemas de banco de dados e a capacidade de formalizar e controlar o próprio processo de evolução de banco de dados o que deve ajudar na integração de um sistema de banco de dados em seu ambiente operacional\.                                                              |
+| Quais são as malefícios da proposta de evolução?                                                                                                      | Uma possível desvantagem é a evolução atrelada à linguagem Prolog, entretanto ao final do estudo os autores apresentam que a abordagem pode ser utilizada independente de plataforma\.                                                                                                                                                                                                                                                                                                                                                       |
+| Quais são as tendências da proposta de evolução?                                                                                                      | O artigo não apresenta nenhuma tendência\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+------------------------------------
 **A03 - A decision support system for database evolution using data model independent architecture**
 
+| Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                         |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Título                                                                                                                                                | A decision support system for database evolution using data model independent architecture                                                                                                                                                                                                                                                                                                                                        |
+| Autor\(es\)                                                                                                                                           | Cheng Hsu                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Ano                                                                                                                                                   | 1986                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Qual conferência/anal o artigo foi publicado?                                                                                                         | Computers & Operations Research                                                                                                                                                                                                                                                                                                                                                                                                   |
+| O objetivo está claro?                                                                                                                                | Sim                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| Esse estudo aborda                                                                                                                                    | Evolução de Banco de Dados                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           | Banco de larga escala                                                                                                                                                                                                                                                                                                                                                                                                             |
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? | Não realiza uma evolução apenas apoia                                                                                                                                                                                                                                                                                                                                                                                             |
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?                        | No estudo foi desenvolvido uma evolução de um sistema de suporte a decisão \(DSS\) para sistemas de banco de dados \(DBS\) baseado na filosofia e metodologia de controle adaptativo e confiabilidade do sistema\. Além disso, foi proposto uma arquitetura de quatro esquemas que promete a independência do modelo de dados a fim de colaborar de forma sinérgica com o DSS para alcançar toda a gama de gerenciamento do DBS\. |
+| Quais são os benefícios da proposta de evolução?                                                                                                      | Sistema para apoiar a evolução pois na época não havia muito sobre o assunto\.                                                                                                                                                                                                                                                                                                                                                    |
+| Quais são as malefícios da proposta de evolução?                                                                                                      | Não consta no estudo\.                                                                                                                                                                                                                                                                                                                                                                                                            |
+| Quais são as tendências da proposta de evolução?                                                                                                      | Implementação e o estudo empírico da arquitetura de quatro esquemas\.                                                                                                                                                                                                                                                                                                                                                             |
+------------------------------------
 **A04 - A framework for knowledge discovery and evolution in databases**
-
+| Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Título                                                                                                                                                | A Framework for Knowledge Discovery and Evolution in Databases                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| Autor\(es\)                                                                                                                                           | Jong P\. Yoon and Larry Kerschberg                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Ano                                                                                                                                                   | 1993                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| Qual conferência/anal o artigo foi publicado?                                                                                                         | IEEE Transactions on Knowledge and Data Engineering                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| O objetivo está claro?                                                                                                                                | Sim                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Esse estudo aborda                                                                                                                                    | Evolução de Banco de Dados                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           | O estudo não apresenta um tipo de aplicação específico, ele  apresenta somente o domínio de bancos de dados relacionais\.                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? | O estudo não afirma o que é mas apresentam que para conciliar as regras descobertas nas práticas que apoiam eles conciliam ou harmonizam as novas regras do banco de dados com as antigas, para manter a consistência\. Para isto estenderam o conceito de modelos para interpretar regras e restrições\. Uma nova regra e as regras existentes são integradas pelo método de verificação de consistência de conhecimento\. O resultado dessa verificação é um conjunto de esquemas modelo, cada um deles representando um mundo possível" |
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?                        | O estudo faz uso de técnicas de banco de dados para descobrir novas regras\. Eles usam uma consulta de banco de dados para descobrir novas regras, usando não apenas exemplos positivos \(a resposta a uma consulta \) mas também exemplos negativos \(que não são aceitas e que podem fazer sentido de ter\)\.                                                                                                                                                                                                                            |
+| Quais são os benefícios da proposta de evolução?                                                                                                      | Geram varias opções de evolução e pode escolher a melhor                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Quais são as malefícios da proposta de evolução?                                                                                                      | O estudo não apresenta nenhum malefícios mas os autores disseram que demais análises ficaram para um estudo futuro\.                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| Quais são as tendências da proposta de evolução?                                                                                                      | Não foram informadas tendências apenas a realização de outras análises\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+------------------------------------
 **A05 - A logic framework to support database refactoring**
+| Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                       |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Título                                                                                                                                                | A Logic Framework to Support Database Refactoring                                                                                                                                                                                                                                                                                                                                               |
+| Autor\(es\)                                                                                                                                           | Shi\-Kuo ChangVincenzo DeufemiaGiuseppe PoleseMario Vacca                                                                                                                                                                                                                                                                                                                                       |
+| Ano                                                                                                                                                   | 2007                                                                                                                                                                                                                                                                                                                                                                                            |
+| Qual conferência/anal o artigo foi publicado?                                                                                                         | Database and Expert Systems Applications                                                                                                                                                                                                                                                                                                                                                        |
+| O objetivo está claro?                                                                                                                                | Sim                                                                                                                                                                                                                                                                                                                                                                                             |
+| Esse estudo aborda                                                                                                                                    | Refatoração de Banco de Dados                                                                                                                                                                                                                                                                                                                                                                   |
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           | O estudo não apresenta seu domínio específico apenas deixa subentendido que seja modelos relacionais\.                                                                                                                                                                                                                                                                                          |
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? | Framework para refatoração de banco de dados baseado em lógica epistêmica\. O framework define um modelo lógico de alterações e usa um agente para descobrir e resolver inconsistências\. Além disso, ele analisa o impacto das alterações nas consultas\.                                                                                                                                      |
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?                        | Como base do framework temos a lógica epistêmica\. A lógica epistêmica é a lógica do conhecimentos\. Trata dos mecanismos de raciocínio do conhecimento e do processo de revisão de uma base de crenças\.                                                                                                                                                                                       |
+| Quais são os benefícios da proposta de evolução?                                                                                                      | O estudo não apresenta eplicitamente suas vantagens\.                                                                                                                                                                                                                                                                                                                                           |
+| Quais são as malefícios da proposta de evolução?                                                                                                      | Um dos malefícios seria os agentes utilizados atualmente no framework que necessitariam ser mais autônamos e comunicativos                                                                                                                                                                                                                                                                      |
+| Quais são as tendências da proposta de evolução?                                                                                                      | O estudo aponta como tendência a investigação dos sitemas de regras e suas propriedades\. Bem como, a possibilidade de explorar uma segunda geração a lógica epistêmica e a possibilidade de utilizar ferramentas baseadas em linguagens visuais capazes de suportar o processo de refatoração de banco diretamente no esquema conceitual ou lógico por meio de operadores gestuais especiais\. |
 
+------------------------------------
 **A06 - A Model for Compound Type Changes Encountered in Schema Evolution**
-
+------------------------------------
 **A07 - A model for schema evolution in temporal relational databases**
-
+------------------------------------
 **A08 - A taxonomy of changes in schema evolution**
-
+------------------------------------
 **A09 - A transparent approach for database schema evolution using view mechanism**
-
+------------------------------------
 **A10 - A unit test approach for database schema evolution**
-
+------------------------------------
 **A11 - A workflow for database refactoring**
-
+------------------------------------
 **A12 - Accommodating instance heterogeneities in database integration**
-
+------------------------------------
 **A13 - Adaptive query formulation to handle database evolution**
-
+------------------------------------
 **A14 - An adapter-based approach to co-evolve generated SQL in model-to-text transformations**
-
+------------------------------------
 **A15 - An architecture for managing database evolution**
-
+------------------------------------
 **A16 - An entity-relationship approach to schema evolution**
-
+------------------------------------
 **A17 - Application and relational database co-refactoring**
-
+------------------------------------
 **A18 - Automated co-evolution of conceptual models, physical databases, and mappings**
-
+------------------------------------
 **A19 - Automatic adaptation of software applications to database evolution by graph differencing and AOP-based dynamic patching**
-
+------------------------------------
 **A20 - Automating database schema evolution in information system upgrades**
-
+------------------------------------
 **A21 - Automating the database schema evolution process**
-
+------------------------------------
 **A22 - AutonomousDB: A tool for autonomic propagation of schema updates in heterogeneous multi-database environments**
-
+------------------------------------
 **A23 - Axiomatization of the evolution of XML database schema**
-
+------------------------------------
 **A24 - Beyond database schema evolution**
-
+------------------------------------
 **A25 - Cleager: Eager schema evolution in NoSQL document stores**
-
+------------------------------------
 **A26 - CoDEL  A relationally complete language for database evolution**
-
+------------------------------------
 **A27 - CODS: Evolving data efficiently and scalably in column oriented databases**
-
+------------------------------------
 **A28 - Continuous deployment and schema evolution in SQL databases**
-
+------------------------------------
 **A29 - ControVol: A framework for controlled schema evolution in NoSQL application development**
-
+------------------------------------
 **A30 - DAHLIA: A visual analyzer of database schema evolution**
-
+------------------------------------
 **A31 - Data schema design as a schema evolution process**
-
+------------------------------------
 **A32 - Database evolution for software product lines**
-
+------------------------------------
 **A33 - Database evolution: the {DB}-{MAIN} approach**
-
+------------------------------------
 **A34 - Database reverse engineering based on meta-models**
-
+------------------------------------
 **A35 - Database schema evolution through the specification and maintenance of changes on entities and relationships**
-
+------------------------------------
 **A36 - Database schema evolution using ever diagrams**
-
+------------------------------------
 **A37 - Design and implementation of database schema evolution for service continuity of web-based internet applications**
-
+------------------------------------
 **A38 - Detecting and Preventing Program Inconsistencies under Database Schema Evolution**
-
+------------------------------------
 **A39 - Domain-knowledge-guided schema evolution for accounting database systems**
-
+------------------------------------
 **A40 - Evolutionary database design: Enhancing data abstraction through database modularization to achieve graceful schema evolution**
-
+------------------------------------
 **A41 - Experiences with EDO: An evolutionary database optimizer**
-
+------------------------------------
 **A42 - Extending a view mechanism to support schema evolution in federated database systems**
-
+------------------------------------
 **A43 - Graceful database schema evolution: The PRISM workbench**
-
+------------------------------------
 **A44 - Growing up with stability: How open-source relational databases evolve**
-
+------------------------------------
 **A45 - Hecataeus: A what-if analysis tool for database schema evolution**
-
+------------------------------------
 **A46 - HECATAEUS: Regulating schema evolution**
-
+------------------------------------
 **A47 - Language extensions for the automation of database schema evolution**
-
+------------------------------------
 **A48 - Lossless conditional schema evolution**
-
+------------------------------------
 **A49 - Management Of Schema Evolution In Databases**
-
+------------------------------------
 **A50 - Managing and Querying Transaction-time Databases Under Schema Evolution**
-
+------------------------------------
 **A51 - Managing the evolution and customization of database schemas in information system ecosystems**
-
+------------------------------------
 **A52 - Managing the history of metadata in support for DB archiving and schema evolution**
-
+------------------------------------
 **A53 - MeDEA: A database evolution architecture with traceability**
-
+------------------------------------
 **A54 - Metadata to support data warehouse evolution**
-
+------------------------------------
 **A55 - Model-Driven reengineering of database**
-
+------------------------------------
 **A56 - Model-driven, view-based evolution of relational databases**
-
+------------------------------------
 **A57 - Modeling data warehouse schema evolution over extended hierarchy semantics**
-
+------------------------------------
 **A58 - Models@run.time for object-relational mapping supporting schema evolution**
-
+------------------------------------
 **A59 - Multidimensional schema evolution: Integrating new OLAP requirements**
-
+------------------------------------
 **A60 - Multitemporal conditional schema evolution**
-
+------------------------------------
 **A61 - NoSQL schema evolution and big data migration at scale**
-
+------------------------------------
 **A62 - Preserving XML queries during schema evolution**
-
+------------------------------------
 **A63 - PRIMA: Archiving and querying historical data with evolving schemas**
-
+------------------------------------
 **A64 - Requirements ontology and multi-representation strategy for database schema evolution**
-
+------------------------------------
 **A65 - Robust and simple database evolution**
-
+------------------------------------
 **A66 - Schema {Evolution} in {Data} {Warehouses}**
-
+------------------------------------
 **A67 - Schema evolution and gravitation to rigidity: A tale of calmness in the lives of structured data**
-
+------------------------------------
 **A68 - Schema evolution for databases and data warehouses**
-
+------------------------------------
 **A69 - Schema evolution for object-based accounting database systems**
-
+------------------------------------
 **A70 - Schema evolution in data warehousing environments a schema transformation-based approach**
-
+------------------------------------
 **A71 - Schema evolution via multi-version metadata in SaaS**
-
+------------------------------------
 **A72 - Schema repository for database schema evolution**
-
+------------------------------------
 **A73 - Self-healing data exchange process under evolving schemas: A new mapping adaptation approach based on self-optimization**
-
+------------------------------------
 **A74 - SQL/SE: A Query Language Extension for Databases Supporting Schema Evolution**
-
+------------------------------------
 **A75 - Strategy for database application evolution: The DB-MAIN approach**
-
+------------------------------------
 **A76 - Support for schema evolution in data stream management systems**
-
+------------------------------------
 **A77 - Supporting database evolution: Using ontologies matching**
-
+------------------------------------
 **A78 - Supporting schema evolution in schema-less NoSQL data stores**
-
+------------------------------------
 **A79 - Synchronization of queries and views upon schema evolutions: A survey**
-
+------------------------------------
 **A80 - The PRISM workwench: Database schema evolution without tears**
-
+------------------------------------
 **A81 - The schema evolution and data migration framework of the environmental mass database IMIS**
-
+------------------------------------
 **A82 - Three levels of reuse for supporting the evolution of database schemas**
-
+------------------------------------
 **A83 - Toward a database refactoring support tool**
-
+------------------------------------
 **A84 - Towards an efficient and effective framework for the evolution of scientific databases**
-
+------------------------------------
 **A85 - Transaction-based specification of database evolution**
-
+------------------------------------
 **A86 - Understanding database schema evolution: A case study**
-
+------------------------------------
 **A87 - Understanding schema evolution as a basis for database reengineering**
-
+------------------------------------
 **A88 - Update rewriting and integrity constraint maintenance in a schema evolution support system: PRISM++**
-
+------------------------------------
 **A89 - VESEL: Visual exploration of schema evolution using provenance queries**
-
+------------------------------------
 **A90 - Worry-free database upgrades: Automated model-driven evolution of schemas and complex mappings**
-
+------------------------------------
 **A91 - Zero-downtime SQL database schema evolution for continuous deployment**
-
+------------------------------------
 ## Análise de Dados
 ***
