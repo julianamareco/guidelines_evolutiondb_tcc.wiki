@@ -125,6 +125,101 @@
 ## Avaliação da Qualidade
 ***
 
+| ID  | Título                                                                                                                        | AQ01    | AQ02    | AQ03    | AQ04    | AQ05    | Total |
+|-----|-------------------------------------------------------------------------------------------------------------------------------|---------|---------|---------|---------|---------|-------|
+| A01 | A conceptual approach to database applications evolution                                                                      | Parcial | Sim     | Sim     | Parcial | Não     | 3\.0  |
+| A02 | A controllable Prolog database system                                                                                         | Sim     | Sim     | Parcial | Parcial | Não     | 3\.0  |
+| A03 | A decision support system for database evolution using data model independent architecture                                    | Parcial | Não     | Sim     | Parcial | Não     | 3\.0  |
+| A04 | A framework for knowledge discovery and evolution in databases                                                                | Parcial | Parcial | Sim     | Parcial | Não     | 2\.5  |
+| A05 | A logic framework to support database refactoring                                                                             | Parcial | Sim     | Sim     | Parcial | Não     | 3\.0  |
+| A06 | A Model for Compound Type Changes Encountered in Schema Evolution                                                             | Parcial | Parcial | Sim     | Sim     | Não     | 3\.0  |
+| A07 | A model for schema evolution in temporal relational databases                                                                 | Parcial | Não     | Sim     | Parcial | Não     | 2\.0  |
+| A08 | A taxonomy of changes in schema evolution                                                                                     |         |         |         |         |         |       |
+| A09 | A transparent approach for database schema evolution using view mechanism                                                     | Parcial | Sim     | Parcial | Sim     | Não     | 3\.0  |
+| A10 | A unit test approach for database schema evolution                                                                            | Parcial | Sim     | Sim     | Sim     | Não     | 3\.5  |
+| A11 | A workflow for database refactoring                                                                                           | Parcial | Parcial | Sim     | Parcial | Não     | 2\.5  |
+| A12 | Accommodating instance heterogeneities in database integration                                                                |         |         |         |         |         |       |
+| A13 | Adaptive query formulation to handle database evolution                                                                       | Parcial | Não     | Sim     | Sim     | Não     | 2\.5  |
+| A14 | An adapter\-based approach to co\-evolve generated SQL in model\-to\-text transformations                                     | Parcial | Sim     | Sim     | Sim     | Parcial | 4\.0  |
+| A15 | An architecture for managing database evolution                                                                               | Parcial | Não     | Sim     | Parcial | Não     | 2\.0  |
+| A16 | An entity\-relationship approach to schema evolution                                                                          | Sim     | Sim     | Sim     | Parcial | Não     | 3\.5  |
+| A17 | Application and relational database co\-refactoring                                                                           | Parcial | Sim     | Não     | Sim     | Não     | 2\.5  |
+| A18 | "Automated co\-evolution of conceptual models, physical databases, and mappings"                                              | Sim     | Sim     | Não     | Parcial | Não     | 2\.5  |
+| A19 | Automatic adaptation of software applications to database evolution by graph differencing and AOP\-based dynamic patching     | Parcial | Não     | Sim     | Sim     | Não     | 2\.5  |
+| A20 | Automating database schema evolution in information system upgrades                                                           | Parcial | Sim     | Não     | Parcial | Não     | 2\.0  |
+| A21 | Automating the database schema evolution process                                                                              |         |         |         |         |         |       |
+| A22 | AutonomousDB: A tool for autonomic propagation of schema updates in heterogeneous multi\-database environments                | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A23 | Axiomatization of the evolution of XML database schema                                                                        | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A24 | Beyond database schema evolution                                                                                              | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A25 | Cleager: Eager schema evolution in NoSQL document stores                                                                      | Sim     | Não     | Sim     | Não     | Não     | 2\.0  |
+| A26 | CoDEL  A relationally complete language for database evolution                                                                | Parcial | Sim     | Não     | Parcial | Não     | 2\.0  |
+| A27 | CODS: Evolving data efficiently and scalably in column oriented databases                                                     | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A28 | Continuous deployment and schema evolution in SQL databases                                                                   | Sim     | Sim     | Sim     | Parcial | Sim     | 4\.5  |
+| A29 | ControVol: A framework for controlled schema evolution in NoSQL application development                                       | Sim     | Sim     | Sim     | Parcial | Não     | 3\.5  |
+| A30 | DAHLIA: A visual analyzer of database schema evolution                                                                        | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A31 | Data schema design as a schema evolution process                                                                              | Parcial | Não     | Sim     | Parcial | Não     | 2\.0  |
+| A32 | Database evolution for software product lines                                                                                 | Sim     | Sim     | Não     | Parcial | Não     | 2\.5  |
+| A33 | Database evolution: the \{DB\}\-\{MAIN\} approach                                                                             | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A34 | Database reverse engineering based on meta\-models                                                                            |         |         |         |         |         |       |
+| A35 | Database schema evolution through the specification and maintenance of changes on entities and relationships                  | Não     | Sim     | Sim     | Parcial | Não     | 2\.5  |
+| A36 | Database schema evolution using ever diagrams                                                                                 | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A37 | Design and implementation of database schema evolution for service continuity of web\-based internet applications             | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A38 | Detecting and Preventing Program Inconsistencies under Database Schema Evolution                                              |         |         |         |         |         |       |
+| A39 | Domain\-knowledge\-guided schema evolution for accounting database systems                                                    | Sim     | Sim     | Não     | Parcial | Não     | 2\.5  |
+| A40 | Evolutionary database design: Enhancing data abstraction through database modularization to achieve graceful schema evolution | Parcial | Não     | Sim     | Parcial | Não     | 2\.0  |
+| A41 | Experiences with EDO: An evolutionary database optimizer                                                                      | Parcial | Não     | Sim     | Sim     | Não     | 2\.5  |
+| A42 | Extending a view mechanism to support schema evolution in federated database systems                                          | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A43 | Graceful database schema evolution: The PRISM workbench                                                                       | Parcial | Não     | Sim     | Parcial | Não     | 2\.0  |
+| A44 | Growing up with stability: How open\-source relational databases evolve                                                       |         |         |         |         |         |       |
+| A45 | Hecataeus: A what\-if analysis tool for database schema evolution                                                             | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A46 | HECATAEUS: Regulating schema evolution                                                                                        | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A47 | Language extensions for the automation of database schema evolution                                                           | Sim     | Sim     | Sim     | Parcial | Não     | 3\.5  |
+| A48 | Lossless conditional schema evolution                                                                                         | Parcial | Sim     | Sim     | Parcial | Não     | 3\.0  |
+| A49 | Management Of Schema Evolution In Databases                                                                                   |         |         |         |         |         |       |
+| A50 | Managing and Querying Transaction\-time Databases Under Schema Evolution                                                      |         |         |         |         |         |       |
+| A51 | Managing the evolution and customization of database schemas in information system ecosystems                                 |         |         |         |         |         |       |
+| A52 | Managing the history of metadata in support for DB archiving and schema evolution                                             | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A53 | MeDEA: A database evolution architecture with traceability                                                                    |         |         |         |         |         |       |
+| A54 | Metadata to support data warehouse evolution                                                                                  |         |         |         |         |         |       |
+| A55 | Model\-Driven reengineering of database                                                                                       | Sim     | Sim     | Sim     | Sim     | Não     | 4\.0  |
+| A56 | "Model\-driven, view\-based evolution of relational databases"                                                                | Parcial | Não     | Sim     | Parcial | Não     | 2\.0  |
+| A57 | Modeling data warehouse schema evolution over extended hierarchy semantics                                                    | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A58 | Models@run\.time for object\-relational mapping supporting schema evolution                                                   | Sim     | Sim     | Sim     | Sim     | Sim     | 5\.0  |
+| A59 | Multidimensional schema evolution: Integrating new OLAP requirements                                                          | Parcial | Parcial | Sim     | Sim     | Não     | 3\.0  |
+| A60 | Multitemporal conditional schema evolution                                                                                    | Não     | Não     | Sim     | Parcial | Não     | 1\.5  |
+| A61 | NoSQL schema evolution and big data migration at scale                                                                        | Sim     | Não     | Sim     | Sim     | Sim     | 4\.0  |
+| A62 | Preserving XML queries during schema evolution                                                                                | Sim     | Não     | Sim     | Sim     | Não     | 3\.0  |
+| A63 | PRIMA: Archiving and querying historical data with evolving schemas                                                           | Sim     | Sim     | Não     | Parcial | Não     | 2\.5  |
+| A64 | Requirements ontology and multi\-representation strategy for database schema evolution                                        |         |         |         |         |         |       |
+| A65 | Robust and simple database evolution                                                                                          |         |         |         |         |         |       |
+| A66 | Schema \{Evolution\} in \{Data\} \{Warehouses\}                                                                               | Parcial | Não     | Sim     | Sim     | Não     | 2\.5  |
+| A67 | Schema evolution and gravitation to rigidity: A tale of calmness in the lives of structured data                              | Não     | Não     | Sim     | Parcial | Não     | 1\.5  |
+| A68 | Schema evolution for databases and data warehouses                                                                            |         |         |         |         |         |       |
+| A69 | Schema evolution for object\-based accounting database systems                                                                | Não     | Não     | Sim     | Parcial | Não     | 1\.5  |
+| A70 | Schema evolution in data warehousing environments a schema transformation\-based approach                                     |         |         |         |         |         |       |
+| A71 | Schema evolution via multi\-version metadata in SaaS                                                                          | Sim     | Não     | Sim     | Sim     | Não     | 3\.0  |
+| A72 | Schema repository for database schema evolution                                                                               | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A73 | Self\-healing data exchange process under evolving schemas: A new mapping adaptation approach based on self\-optimization     | Não     | Não     | Sim     | Sim     | Não     | 2\.0  |
+| A74 | SQL/SE: A Query Language Extension for Databases Supporting Schema Evolution                                                  | Sim     | Sim     | Não     | Parcial | Não     | 2\.5  |
+| A75 | Strategy for database application evolution: The DB\-MAIN approach                                                            |         |         |         |         |         |       |
+| A76 | Support for schema evolution in data stream management systems                                                                |         |         |         |         |         |       |
+| A77 | Supporting database evolution: Using ontologies matching                                                                      | Não     | Não     | Sim     | Parcial | Não     | 1\.5  |
+| A78 | Supporting schema evolution in schema\-less NoSQL data stores                                                                 | Sim     | Sim     | Sim     | Parcial | Não     | 3\.5  |
+| A79 | Synchronization of queries and views upon schema evolutions: A survey                                                         |         |         |         |         |         |       |
+| A80 | The PRISM workwench: Database schema evolution without tears                                                                  |         |         |         |         |         |       |
+| A81 | The schema evolution and data migration framework of the environmental mass database IMIS                                     | Parcial | Não     | Sim     | Parcial | Não     | 2\.0  |
+| A82 | Three levels of reuse for supporting the evolution of database schemas                                                        |         |         |         |         |         |       |
+| A83 | Toward a database refactoring support tool                                                                                    |         |         |         |         |         |       |
+| A84 | Towards an efficient and effective framework for the evolution of scientific databases                                        | Parcial | Não     | Sim     | Sim     | Não     | 2\.5  |
+| A85 | Transaction\-based specification of database evolution                                                                        | Sim     | Sim     | Sim     | Parcial | Não     | 3\.5  |
+| A86 | Understanding database schema evolution: A case study                                                                         |         |         |         |         |         |       |
+| A87 | Understanding schema evolution as a basis for database reengineering                                                          |         |         |         |         |         |       |
+| A88 | Update rewriting and integrity constraint maintenance in a schema evolution support system: PRISM\+\+                         | Sim     | Sim     | Sim     | Parcial | Não     | 3\.5  |
+| A89 | VESEL: Visual exploration of schema evolution using provenance queries                                                        | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
+| A90 | Worry\-free database upgrades: Automated model\-driven evolution of schemas and complex mappings                              | Parcial | Sim     | Sim     | Parcial | Não     | 3\.0  |
+| A91 | Zero\-downtime SQL database schema evolution for continuous deployment                                                        | Sim     | Sim     | Sim     | Sim     | Sim     | 5\.0  |
+
+
 ## Extração de Dados
 ***
 
