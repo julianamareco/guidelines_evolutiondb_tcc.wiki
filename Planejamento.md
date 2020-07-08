@@ -17,7 +17,7 @@ Em cenários modernos de desenvolvimento de software que incluem tarefas automat
 |ID|Descrição
 |----------|-----|
 |**QP1.** | Quais são os domínios de aplicação dos projetos relatados como alvo de práticas de evolução de banco de dados?|
-|**QP2.** |Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|
+|**QP2.** |Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que realizam a evolução de banco de dados?|
 |**QP3.** |Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados? |
 |**QP4.**| Quais são os benefícios, malefícios e tendências relatadas pelos estudos?|
 
