@@ -218,4 +218,10 @@
 | A89 | VESEL: Visual exploration of schema evolution using provenance queries                                                        | Sim     | Não     | Sim     | Parcial | Não     | 2\.5  |
 | A90 | Worry\-free database upgrades: Automated model\-driven evolution of schemas and complex mappings                              | Parcial | Sim     | Sim     | Parcial | Não     | 3\.0  |
 | A91 | Zero\-downtime SQL database schema evolution for continuous deployment                                                        | Sim     | Sim     | Sim     | Sim     | Sim     | 5\.0  |
-                                                                                                                                                                                                                                                                                                                                                   
+
+## Extração de Dados
+***
+
+## Análise de Dados
+***
+                                                                                                                                                                                                                                                                                                                                                  
