@@ -1,6 +1,3 @@
-## Extração de Dados
-***
-
 **A01 - A conceptual approach to database applications evolution**
 
 | Dados                                                                                                                                                 | Resposta                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
