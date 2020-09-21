@@ -1123,8 +1123,40 @@
 
 ------------------------------------
 **A82 - Three levels of reuse for supporting the evolution of database schemas**
+| Perguntas|Respostas|
+|------|------|
+| Título                                                                                                                                                ||
+| Autor\(es\)                                                                                                                                           ||
+| Ano                                                                                                                                                   ||
+| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
+| O objetivo está claro?                                                                                                                                ||
+| Esse estudo aborda                                                                                                                                    ||
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
+||
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
+||
+| Quais são os benefícios da proposta de evolução?                                                                                                      ||
+| Quais são as malefícios da proposta de evolução?                                                                                                      ||
+| Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
 **A83 - Toward a database refactoring support tool**
+| Perguntas|Respostas|
+|------|------|
+| Título                                                                                                                                                ||
+| Autor\(es\)                                                                                                                                           ||
+| Ano                                                                                                                                                   ||
+| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
+| O objetivo está claro?                                                                                                                                ||
+| Esse estudo aborda                                                                                                                                    ||
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
+||
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
+||
+| Quais são os benefícios da proposta de evolução?                                                                                                      ||
+| Quais são as malefícios da proposta de evolução?                                                                                                      ||
+| Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
 **A84 - Towards an efficient and effective framework for the evolution of scientific databases**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                               |
@@ -1161,8 +1193,42 @@
 
 ------------------------------------
 **A86 - Understanding database schema evolution: A case study**
+| Perguntas|Respostas|
+|------|------|
+| Título                                                                                                                                                ||
+| Autor\(es\)                                                                                                                                           ||
+| Ano                                                                                                                                                   ||
+| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
+| O objetivo está claro?                                                                                                                                ||
+| Esse estudo aborda                                                                                                                                    ||
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
+||
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
+||
+| Quais são os benefícios da proposta de evolução?                                                                                                      ||
+| Quais são as malefícios da proposta de evolução?                                                                                                      ||
+| Quais são as tendências da proposta de evolução?                                                                                                      ||
+
 ------------------------------------
 **A87 - Understanding schema evolution as a basis for database reengineering**
+
+| Perguntas|Respostas|
+|------|------|
+| Título                                                                                                                                                ||
+| Autor\(es\)                                                                                                                                           ||
+| Ano                                                                                                                                                   ||
+| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
+| O objetivo está claro?                                                                                                                                ||
+| Esse estudo aborda                                                                                                                                    ||
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
+||
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
+||
+| Quais são os benefícios da proposta de evolução?                                                                                                      ||
+| Quais são as malefícios da proposta de evolução?                                                                                                      ||
+| Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
 **A88 - Update rewriting and integrity constraint maintenance in a schema evolution support system: PRISM++**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                 |
