@@ -1,18 +1,12 @@
-Após a aplicação dos critérios de qualidade, foi realizada a extração de dados dos estudos aceitos utilizando o formulário de extração já apresentado na Subseção \ref{subsec:formularioextracao}. A análise dos estudos foi realizada parcialmente, sendo feita em 55 estudos dos 167 aceitos. Portanto, nesta seção será apresentado os resultados preliminares relacionados as respostas das questões de pesquisa especificadas na Subseção \ref{subsec:questoespesquisa}.
+Após a aplicação dos critérios de qualidade, foi realizada a extração de dados dos estudos aceitos utilizando o formulário de extração. A análise dos estudos foi realizada nos 91 aceitos. Portanto, será apresentado os resultados relacionados as respostas das questões de pesquisa.
 
-Com a extração dos dados dos artigos foi possível montar um gráfico de estudos por ano parcial. Neste gráfico, apresentado na Figura \ref{fig:estudosporano}, podemos ver que, apesar de em alguns altos e baixos, os estudos relacionados a evolução de banco de dados e suas derivações se mostra um tópico atual de pesquisa.
+Com a extração dos dados dos artigos foi possível montar um gráfico de estudos por ano. Neste gráfico podemos ver que, apesar de em alguns altos e baixos, os estudos relacionados a evolução de banco de dados e suas derivações se mostra um tópico atual de pesquisa.
+
+INSERIR AQUI O GRÁFICO DE ESTUDOS POR AANO !!!!!!
 
 A seguir, apresenta-se a análise pontual das questões de pesquisa.
 
-\begin{figure}[ht]
-	\includegraphics[width=450pt]{img/estudosporano.png}
-	\centering
-	\caption{Quantidade de estudos por ano}
-	\label{fig:estudosporano}
-\end{figure}
-
-
-\textbf{QP1.} \textit{Quais são os domínios de aplicação dos projetos relatados como alvo de práticas de evolução de banco de dados?}
+QP1. Quais são os domínios de aplicação dos projetos relatados como alvo de práticas de evolução de banco de dados?
 
 Após a análise parcial dos estudos selecionados, é possível observar que a maioria dos estudos não aborda um domínio específico de aplicação e sim um tipo de banco de dados específicos. Sabendo disto, foram identificados, sem a especificação, nove estudos focados em bancos de dados relacionais (E133, E68, E123, E62, E50, E118, E106, E32,E59), seis estudos focados somente em banco de dados que utilizam a linguagem \ac{sql} para realizar seu gerenciamento (E74, E19, E80, E107, E113, E108). Outros bancos relacionais que também foram o foco de alguns estudos, como o PostgreSQL (E110), Oracle (E13) e XML com um modelo relacional (E136), com um estudo apresentado para cada tipo de banco mencionado.
 
