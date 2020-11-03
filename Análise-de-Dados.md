@@ -20,7 +20,7 @@ Até o momento, os demais estudos não apresentam explicitamente o tipo ou domí
 
 A maioria dos estudos não apresenta uma maneira de realizar a evolução de banco de dados. Entretanto, podemos citar algumas encontradas até o momento. Entre elas, a mais popular é o uso de abordagens juntamente com ferramentas, em cerca de treze estudos apresentam esta alternativa. Outro modo apresentado seria através do uso de modelos propostos, onde são expressados ambas versões do banco e a relação entre si, (A17, A58). Dois estudos tinham proposta de novas linguagens para evoluir o banco (A26, A85). Também foram encontrados dois artigos que apresentavam _frameworks_ com o mesmo intuito (A05, A29). Extensões de ide e de Linguagens já utilizadas no cenário de desenvolvimento, como sql, também são utilizadas para realizar de maneira (semi-)automatizada a evolução do banco de dados.
 
-Em decorrência de não apresentar uma contribuição substancial, mas sim discutir como o engenheiro de software deve proceder para realizar a evolução, alguns estudos foram classificados como outros (A04). Dentro desta categoria também foram encontrados um ambiente para evolução, um kit de ferramentas, um Sistema, um esquema proposto. Além desses, também foram encontrados um \ac{smo}, responsável por definir uma série de modificações de esquema através de operações, os smo são consideravelmente utilizados em outras propostas para evolução. Na Tabela \ref{tab:realizamevolucao}, é possível encontrar mais detalhes relacionados a cada modo mencionado.
+Em decorrência de não apresentar uma contribuição substancial, mas sim discutir como o engenheiro de software deve proceder para realizar a evolução, alguns estudos foram classificados como outros (A04). Dentro desta categoria também foram encontrados um ambiente para evolução, um kit de ferramentas, um Sistema, um esquema proposto. Além desses, também foram encontrados um \ac{smo}, responsável por definir uma série de modificações de esquema através de operações, os smo são consideravelmente utilizados em outras propostas para evolução. Na Tabela abaixo, é possível encontrar mais detalhes relacionados a cada modo mencionado.
 
 
 | ID  | Tipo      | Descrição                                                                                                                                                                                               |
@@ -54,73 +54,66 @@ Em decorrência de não apresentar uma contribuição substancial, mas sim discu
 | A91 | Abordagem | Abordagem para implantar vários esquemas ativos simultaneamente e migrar dados entre esses esquemas\.                                                                                                   |
 
 
-\textbf{QP3.}\textit{Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/ abordagens que apoiam a evolução de banco de dados ?}
+**QP3.** Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/ abordagens que apoiam a evolução de banco de dados ?
 
 Vários estudos foram encontrados com o objetivo de apoiar a evolução de banco de dados. Com oito estudos, o uso de abordagens caracteriza a maioria dos tipos de trabalhos anualizados até o momento (A66, A78, A55, A19, A48, A59, A91, A72) e de ferramentas (A29, A07, A22, A90, A43, A28, A57, A01). Se observa que modelos também são muito utilizados como apoio à evolução de banco de dados, já que foram encontrados seis estudos utilizando ou propondo modelos com a finalidade de expressar mais informações relacionadas à evolução (A35, A07, A13, A58, A60, A23). \textit{Frameworks} (A81, A84, A25, A47), Processos (A10, A40, A11, A73), Sistemas (A31, A03, A06, A89) e Tecnologias (A16, A14, A72) são mencionados por quatro estudos e também são utilizados para realizar a evolução.
 
 Outro modo de apoio à evolução é através do uso de técnicas, apresentadas apenas num artigo (A04). Foram encontrados também estudos que usam arquiteturas (A15, A71, A56), mecanismos para apoiar alguma etapa como, por exemplo, a migração de dados entre um esquema antigo para um esquema evoluído, também tiveram destaque (A42, A37). 
 
-Dentre os estudos analisados até o momento foi encontrada uma Linguagem que tem o objetivo somente de realizar a evolução do Banco de Dados (A02). A lógica epistêmica, que é uma lógica complementar a lógica clássica que trata dos conhecimentos, também foi utilizada (A05). Seguido da lógica epistêmica, também apareceram outros modos como metodologia para realizar o gerenciamento (A77), estratégias de como realizar a evolução (A61), uma plataforma de apoio (A27). Os SMOs (A88) também foram utilizados como apoio à evolução juntamente com \textit{Guidelines} (A33) de como esta atividade pode ser realizada. Na tabela \ref{tab:apoioevolucao}, é possível verificar mais detalhes relacionados a cada estudo que apoia a evolução de banco de dados.
+Dentre os estudos analisados até o momento foi encontrada uma Linguagem que tem o objetivo somente de realizar a evolução do Banco de Dados (A02). A lógica epistêmica, que é uma lógica complementar a lógica clássica que trata dos conhecimentos, também foi utilizada (A05). Seguido da lógica epistêmica, também apareceram outros modos como metodologia para realizar o gerenciamento (A77), estratégias de como realizar a evolução (A61), uma plataforma de apoio (A27). Os SMOs (A88) também foram utilizados como apoio à evolução juntamente com \textit{Guidelines} (A33) de como esta atividade pode ser realizada. Na tabela abaixo, é possível verificar mais detalhes relacionados a cada estudo que apoia a evolução de banco de dados.
 
-\fontsize{11.5}{13}\selectfont
-\begin{longtable}{llp{12cm}}
-\caption{Detalhes dos apoios à evolução de banco de dados}
-\label{tab:apoioevolucao}\\
-\hline
-\multicolumn{1}{c}{\textbf{ID}} & \multicolumn{1}{c}{\textbf{Tipo}} & \multicolumn{1}{c}{\textbf{Descrição}} \\ \hline
-\endhead
+| ID  | Tipo        | Descrição                                                                                                                                                                                                                     |
+|-----|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| A01 | Ferramenta  | DB\-MAIN , uma ferramenta de modelagem genérica dedicada à engenharia de aplicações de bancos de dados e, em particular, ao design de banco de dados, engenharia reversa, reengenharia, integração, manutenção e evolução\.   |
+| A02 | Linguagem   | Linguagem Prolog\.                                                                                                                                                                                                            |
+| A03 | Sistema     | dss para sistemas de banco de dados \(DBS\) baseado na filosofia e metodologia de controle adaptativo e confiabilidade\. Além disso, arquitetura de quatro esquemas que promete a independência do modelo de dados\.          |
+| A04 | Técnica     | Técnicas de banco de dados para descobrir novas regras\.                                                                                                                                                                      |
+| A05 | Outros      | Lógica epistêmica é a lógica do conhecimentos\. Trata dos mecanismos de raciocínio do conhecimento e do processo de revisão de uma base de crenças\.                                                                          |
+| A06 | Sistema     | Sistema chamado Tess que usa modelos para reconhecer mudanças de tipo comparando esquemas e então produz um transformador que pode atualizar dados em um banco de dados para corresponder a uma versão mais nova do esquema\. |
+| A07 | Modelo      | Modelo para registrar a evolução do esquema e um mecanismo para gerenciar catálogos e conjuntos de dados quando ocorrem mudanças                                                                                              |
+| A10 | Processo    | Testes unitários e estratégias de teste\.                                                                                                                                                                                     |
+| A11 | Processo    | Processo, com passo a passo e o que fazer para realizar a evolução do banco de dados utilizando refatoração\.                                                                                                                 |
+| A13 | Modelo      | Modelo baseado em gráficos que captura, de maneira uniforme, relações, visualizações, restrições e consultas\.                                                                                                                |
+| A14 | Tecnologia  | Instruções MOFScript com instruções sql para realizar as transformações\.                                                                                                                                                     |
+| A15 | Arquitetura | Arquitetura para gerenciar a evolução do banco de dados com uma estratégia avançada\.                                                                                                                                         |
+| A16 | Tecnologia  | Esquema Entidade\-Relacionamento\.                                                                                                                                                                                            |
+| A19 | Abordagem   | Abordagem \(AppCatchupDB\) para adaptar automaticamente aplicativos de software à evolução de seus bancos de dados\.                                                                                                          |
+| A22 | Ferramenta  | Ferramenta, a AutonomousDB, que utiliza conceitos de Computação Autonômica aplicada ao sgbd, para auxiliar o DBA na tarefa de evolução do esquema e atualização de propagação                                                 |
+| A23 | Modelo      | Modelo axiomático que fornece uma solução geral para o problema de suportar a evolução de um esquema de banco de dados XML\.                                                                                                  |
+| A25 | Framework   | Estrutura para gerenciar avidamente a evolução de esquema em armazenamentos de documentos nosql sem esquema\.                                                                                                                 |
+| A27 | Outros      | Plataforma que manipula a evolução de dados em bancos de dados orientados por colunas de maneira eficiente \(CODS\)\.                                                                                                         |
+| A28 | Ferramenta  | Ferramenta para realizar a evolução de bando de dados o QuantumDB, em desenvolvimento\.                                                                                                                                       |
+| A29 | Ferramenta  | ide a qual é integrada\.                                                                                                                                                                                                      |
+| A31 | Sistema     | Sistema de gerenciamento de versão para evolução de esquema\.                                                                                                                                                                 |
+| A33 | Outros      | Quatro estratégias importantes para lidar com evolução, ou seja, manutenção antecipada, manutenção reversa, engenharia reversa e antecipação do projeto\.                                                                     |
+| A35 | Modelo      | Modelo entidade relacionamento \(ER\)                                                                                                                                                                                         |
+| A37 | Mecanismo   | Mecanismo de apoio de ponta a ponta à evolução de esquema de banco de dados\.                                                                                                                                                 |
+| A40 | Processo    | Processo para conduzir a evolução do esquema de banco de dados, estendendo a modularização do banco de dados para funcionar de maneira evolucionária\.                                                                        |
+| A41 | Ferramenta  | Ferramenta de projeto de banco de dados chamada de EDO \(Evolutionary Database Optmizer\) que tem o objetivo de gerar um conjunto inicial de representações internas preliminares para um dado modelo de dados conceitual\.   |
+| A42 | Mecanismo   | Mecanismo de visualização aprimorado com recursos de importação/exportação\.                                                                                                                                                  |
+| A43 | Ferramenta  | PRISM, uma ferramenta que suporta a atividade temporal e suscetível a erros da evolução de esquema\.                                                                                                                          |
+| A47 | Framework   | Framework coerente baseado em gráficos para capturar o efeito de possíveis mudanças no software de banco de dados de um Sistema de Informações\.                                                                              |
+| A48 | Abordagem   | Abordagem paramétrica para resolver inconsistências de acordo com as necessidades do aplicativo\.                                                                                                                             |
+| A55 | Abordagem   | Abordagem para medir possíveis impactos nas modificações e utiliza tecnologias como eclipse, QVT, model transformations e EMF\.                                                                                               |
+| A56 | Arquitetura | MeDEA, uma arquitetura de evolução de banco de dados com propriedades de rastreabilidade\.                                                                                                                                    |
+| A57 | Ferramenta  | Ferramenta de software que permite a visualização do impacto da evolução do esquema através do uso de gatilhos e procedimentos armazenados\.                                                                                  |
+| A58 | Modelo      | Modelo para retirar as informações de mapeamento do estado de tempo de execução do aplicativo\.                                                                                                                               |
+| A59 | Abordagem   | Abordagem de duas fases a primeira compara o novo requisito com o MS \(o que caracteriza um data mart\) para detectar os novos elementos de requisito                                                                         |
+| A60 | Modelo      | Modelos conceituais para mudanças de esquema condicionais com muitas propriedades desejáveis que são essenciais para relações que são tuplas com diferentes esquemas\.                                                        |
+| A61 | Outros      | Estratégias para evolução de esquema lento de longo prazo escalável em armazenamentos de dados nosql\.                                                                                                                        |
+| A66 | Abordagem   | Abordagem para adaptar dinamicamente as visualizações de acordo com as mudanças de esquema\.                                                                                                                                  |
+| A71 | Arquitetura | Arquitetura de metadados Multi\-version\.                                                                                                                                                                                     |
+| A72 | Tecnologia  | Repositório de esquemas que é utilizado juntamente com uma Abordagem Preditiva para Evolução do Esquema do Banco de Dados\.                                                                                                   |
+| A73 | Processo    | Processo para apoiar a evolução do banco de dados propondo uma solução para reduzir a intervenção humana necessária para manter os processos de troca de dados após a evolução do esquema\.\.                                 |
+| A77 | Outros      | Metodologia para gerenciar evoluções de banco de dados, explorando duas ontologias\.                                                                                                                                          |
+| A78 | Abordagem   | Abordagem detecta e avisa sobre riscos potenciais, como mudanças na estrutura de dados do passado, incompatibilidade de tipos de dados e perdas de dados\.                                                                    |
+| A81 | Framework   | Framework que suporta a evolução simultânea de modelos de dados orientados a objetos e esquemas relacionais com respeito a um mapeamento relacional de objetos suportado por ferramentas\.                                    |
+| A84 | Framework   | Estrutura de evolução de esquemas baseada em uma abordagem algébrica \(CHiSEL\) que introduz operadores relacionais compostos estendidos e de nível superior adaptados à tarefa de evolução de esquemas\.                     |
+| A88 | Outros      | PRISM \+\+, um Schema Modification Operators \(SMO\), oferece suporte de ponta a ponta para a adaptação de consultas e atualizações através de mudanças estruturais de esquema e evolução de restrições de integridade\.      |
+| A89 | Sistema     | Sistema que permite a exploração de múltiplas versões de esquema \(VESEL\) usando consultas de proveniência\.                                                                                                                 |
+| A90 | Ferramenta  | Visual Studio apoia já que o MoDEF depende do mesmo para funcionar\.                                                                                                                                                          |
+| A91 | Abordagem   | Para realizar a criação das tabelas fantasma e criação das views a abordagem utiliza da ferramenta QuantumDB\.                                                                                                                |
 
-A33 & Outros & Quatro estratégias importantes para lidar com evolução, ou seja, manutenção antecipada, manutenção reversa, engenharia reversa e antecipação do projeto. \\
-A35 & Modelo & Modelo entidade relacionamento (ER) \\
-A42 & Mecanismo & Mecanismo de visualização aprimorado com recursos de importação/exportação. \\
-A66 & Abordagem & Abordagem para adaptar dinamicamente as visualizações de acordo com as mudanças de esquema. \\
-A78 & Abordagem & Abordagem detecta e avisa sobre riscos potenciais, como mudanças na estrutura de dados do passado, incompatibilidade de tipos de dados e perdas de dados. \\
-A81 & \textit{Framework} & \textit{Framework} que suporta a evolução simultânea de modelos de dados orientados a objetos e esquemas relacionais com respeito a um mapeamento relacional de objetos suportado por ferramentas. \\
-A29 & Ferramenta & \ac{ide} a qual é integrada. \\
-A16 & Tecnologia & Esquema Entidade-Relacionamento. \\
-A37 & Mecanismo & Mecanismo de apoio de ponta a ponta à evolução de esquema de banco de dados. \\
-A61 & Outros & Estratégias para evolução de esquema lento de longo prazo escalável em armazenamentos de dados \ac{nosql}. \\
-A07 & Modelo & Modelo para registrar a evolução do esquema e um mecanismo para gerenciar catálogos e conjuntos de dados quando ocorrem mudanças \\
-A04 & Técnica & Técnicas de banco de dados para descobrir novas regras. \\
-A02 & Linguagem & Linguagem Prolog. \\
-A31 & Sistema & Sistema de gerenciamento de versão para evolução de esquema. \\
-A10 & Processo & Testes unitários e estratégias de teste. \\
-A03 & Sistema & \ac{dss} para sistemas de banco de dados (DBS) baseado na filosofia e metodologia de controle adaptativo e confiabilidade. Além disso, arquitetura de quatro esquemas que promete a independência do modelo de dados. \\
-A22 & Ferramenta & Ferramenta, a AutonomousDB, que utiliza conceitos de Computação Autonômica aplicada ao \acp{sgbd}, para auxiliar o DBA na tarefa de evolução do esquema e atualização de propagação \\
-A14 & Tecnologia & Instruções MOFScript com instruções \ac{sql} para realizar as transformações. \\
-A55 & Abordagem & Abordagem para medir possíveis impactos nas modificações e utiliza tecnologias como eclipse, QVT, \textit{model transformations} e EMF. \\
-A19 & Abordagem & Abordagem (AppCatchupDB) para adaptar automaticamente aplicativos de \textit{software} à evolução de seus bancos de dados. \\
-A27 & Outros & Plataforma que manipula a evolução de dados em bancos de dados orientados por colunas de maneira eficiente (CODS). \\
-A13 & Modelo & Modelo baseado em gráficos que captura, de maneira uniforme, relações, visualizações, restrições e consultas. \\
-A15 & Arquitetura & Arquitetura para gerenciar a evolução do banco de dados com uma estratégia avançada. \\
-A84 & \textit{Framework} & Estrutura de evolução de esquemas baseada em uma abordagem algébrica (CHiSEL) que introduz operadores relacionais compostos estendidos e de nível superior adaptados à tarefa de evolução de esquemas. \\
-A77 & Outros & Metodologia para gerenciar evoluções de banco de dados, explorando duas ontologias. \\
-A90 & Ferramenta & Visual Studio apoia já que o MoDEF depende do mesmo para funcionar. \\
-A58 & Modelo & Modelo para retirar as informações de mapeamento do estado de tempo de execução do aplicativo. \\
-A43 & Ferramenta & PRISM, uma ferramenta que suporta a atividade temporal e suscetível a erros da evolução de esquema. \\
-A25 & \textit{Framework} & Estrutura para gerenciar avidamente a evolução de esquema em armazenamentos de documentos \ac{nosql} sem esquema. \\
-A40 & Processo & Processo para conduzir a evolução do esquema de banco de dados, estendendo a modularização do banco de dados para funcionar de maneira evolucionária. \\
-A48 & Abordagem & Abordagem paramétrica para resolver inconsistências de acordo com as necessidades do aplicativo. \\
-A60 & Modelo & Modelos conceituais para mudanças de esquema condicionais com muitas propriedades desejáveis que são essenciais para relações que são tuplas com diferentes esquemas. \\
-A59 & Abordagem & Abordagem de duas fases a primeira compara o novo requisito com o MS (o que caracteriza um data mart) para detectar os novos elementos de requisito \\
-A06 & Sistema & Sistema chamado Tess que usa modelos para reconhecer mudanças de tipo comparando esquemas e então produz um transformador que pode atualizar dados em um banco de dados para corresponder a uma versão mais nova do esquema. \\
-A28 & Ferramenta & Ferramenta para realizar a evolução de bando de dados o QuantumDB, em desenvolvimento. \\
-A47 & \textit{Framework} & \textit{Framework} coerente baseado em gráficos para capturar o efeito de possíveis mudanças no \textit{software} de banco de dados de um Sistema de Informações. \\
-A91 & Abordagem & Para realizar a criação das tabelas fantasma e criação das views a abordagem utiliza da ferramenta QuantumDB. \\
-A88 & Outros & PRISM ++, um \textit{Schema Modification Operators} (SMO), oferece suporte de ponta a ponta para a adaptação de consultas e atualizações através de mudanças estruturais de esquema e evolução de restrições de integridade. \\
-A05 & Outros & Lógica epistêmica é a lógica do conhecimentos. Trata dos mecanismos de raciocínio do conhecimento e do processo de revisão de uma base de crenças. \\
-A11 & Processo & Processo, com passo a passo e o que fazer para realizar a evolução do banco de dados utilizando refatoração. \\
-A89 & Sistema & Sistema que permite a exploração de múltiplas versões de esquema (VESEL) usando consultas de proveniência. \\
-A72 & Tecnologia & Repositório de esquemas que é utilizado juntamente com uma Abordagem Preditiva para Evolução do Esquema do Banco de Dados. \\
-A57 & Ferramenta & Ferramenta de \textit{software} que permite a visualização do impacto da evolução do esquema através do uso de gatilhos e procedimentos armazenados. \\
-A71 & Arquitetura & Arquitetura de metadados \textit{Multi-version}. \\
-A56 & Arquitetura & MeDEA, uma arquitetura de evolução de banco de dados com propriedades de rastreabilidade. \\
-A23 & Modelo & Modelo axiomático que fornece uma solução geral para o problema de suportar a evolução de um esquema de banco de dados XML. \\
-A73 & Processo & Processo para apoiar a evolução do banco de dados propondo uma solução para reduzir a intervenção humana necessária para manter os processos de troca de dados após a evolução do esquema.. \\
-A01 & Ferramenta & DB-MAIN , uma ferramenta de modelagem genérica dedicada à engenharia de aplicações de bancos de dados e, em particular, ao design de banco de dados, engenharia reversa, reengenharia, integração, manutenção e evolução. \\
-A41 & Ferramenta & Ferramenta de projeto de banco de dados chamada de EDO (\textit{Evolutionary Database Optmizer}) que tem o objetivo de gerar um conjunto inicial de representações internas preliminares para um dado modelo de dados conceitual.
-\end{longtable}
-\normalsize
 
 Uma vez que muitos artigos foram analisados e classificados para as questões de pesquisa, foi possível criar um gráfico de bolha, como ilustra a Figura \ref{fig:graficobolha}. Neste gráfico, apresenta-se os atributos de qualidade associados com atividades que visam evoluir ou apoiar a evolução de bancos de dados. Nesse gráfico pode ser observado a qual categoria de evolução cada um dos estudos aborda, com seus respectivos identificadores.
 
