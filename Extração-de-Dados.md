@@ -113,23 +113,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | O estudo não apresenta os malefícios                                                                                                                                                                         |
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo apresenta como tendência/trabalho futuro um estudo sobre versões seletivas e um estudo da coexistência de diferentes esquemas em um único banco de dados relativo aos mesmos intervalos temporais\. |
 ------------------------------------
-**A08 - A taxonomy of changes in schema evolution**
-| Perguntas                                                                                                                                             | Respostas |
-|------|------|
-| Título                                                                                                                                                |           |
-| Autor\(es\)                                                                                                                                           |           |
-| Ano                                                                                                                                                   |           |
-| Qual conferência/anal o artigo foi publicado?                                                                                                         |           |
-| O objetivo está claro?                                                                                                                                |           |
-| Esse estudo aborda                                                                                                                                    |           |
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           |           |
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? |           |
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?                        |           |
-| Quais são os benefícios da proposta de evolução?                                                                                                      |           |
-| Quais são as malefícios da proposta de evolução?                                                                                                      |           |
-| Quais são as tendências da proposta de evolução?                                                                                                      |           |
-------------------------------------
-**A09 - A transparent approach for database schema evolution using view mechanism**
+**A08 - A transparent approach for database schema evolution using view mechanism**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                              |
 |------|------|
 | Título                                                                                                                                                | A Transparent Approach for Database Schema Evolution Using View Mechanism                                                                              |
@@ -145,7 +129,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | O estudo apresenta que em sua abordagem o esquema original e seus dados correspondentes não são preservados\.                                          |
 | Quais são as tendências da proposta de evolução?                                                                                                      | Uma tendência do estudo são as configurações dinâmicas da abordagem\.                                                                                  |
 ------------------------------------
-**A10 - A unit test approach for database schema evolution**
+**A09 - A unit test approach for database schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                               |
 |------|------|
 | Título                                                                                                                                                | A unit test approach for database schema evolution                                                                                                                                                                                                                                                      |
@@ -161,7 +145,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | Como malefício o estudo apresenta que na abordagem as consultas não são totalmente executadas e analisadas\.                                                                                                                                                                                            |
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo aponta como próximos passos a avaliação da abordagem com um conjunto de aplicações da vida real contendo uma variedade de aplicações diferentes, desde sistemas de processamento de transações até depósitos de dados e melhorar a usabilidade dos resultados produzidos                       |
 ------------------------------------
-**A11 - A workflow for database refactoring**
+**A10 - A workflow for database refactoring**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |------|------|
 | Título                                                                                                                                                | A Workflow for Database Refactoring                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
@@ -177,23 +161,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | O modelo anterior do banco de dados não é compatível com o atual\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | Quais são as tendências da proposta de evolução?                                                                                                      | Este estudo não apresenta alguma tendência relacionada\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 ------------------------------------
-**A12 - Accommodating instance heterogeneities in database integration**
-| Perguntas                                                                                                                                             | Respostas                                                      |
-|------|------|
-| Título                                                                                                                                                | Accommodating instance heterogeneities in database integration |
-| Autor\(es\)                                                                                                                                           | Ee\-Peng Lim e Roger HL Chiang                                 |
-| Ano                                                                                                                                                   | 2004                                                           |
-| Qual conferência/anal o artigo foi publicado?                                                                                                         | Decision Support Systems                                       |
-| O objetivo está claro?                                                                                                                                |                                                                |
-| Esse estudo aborda                                                                                                                                    |                                                                |
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           |                                                                |
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? |                                                                |
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?                        |                                                                |
-| Quais são os benefícios da proposta de evolução?                                                                                                      |                                                                |
-| Quais são as malefícios da proposta de evolução?                                                                                                      |                                                                |
-| Quais são as tendências da proposta de evolução?                                                                                                      |                                                                |
-------------------------------------
-**A13 - Adaptive query formulation to handle database evolution**
+**A11 - Adaptive query formulation to handle database evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                          |
 |------|------|
 | Título                                                                                                                                                | Adaptive Query Formulation to Handle Database Evolution                                                                                                                                                                                                                                                                                                                                                            |
@@ -209,7 +177,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | É possível criar políticas diferentes, como no gráfico e no texto\. Mesmo que as políticas definidas do texto são predominantes um conflito entre essas políticas pode gerar diversas confusões no desenvolvimento\.                                                                                                                                                                                               |
 | Quais são as tendências da proposta de evolução?                                                                                                      | Melhorar em técnicas de visualização\.                                                                                                                                                                                                                                                                                                                                                                             |
 ------------------------------------
-**A14 - An adapter-based approach to co-evolve generated SQL in model-to-text transformations**
+**A12 - An adapter-based approach to co-evolve generated SQL in model-to-text transformations**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                              |
 |------|------|
 | Título                                                                                                                                                | An Adapter\-Based Approach to Co\-evolve Generated SQL in Model\-to\-Text Transformations                                                                                                                              |
@@ -225,7 +193,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | Se a estabilidade do esquema do banco de dados for baixa \(ou seja, grande número de liberações\) e o acoplamento de transformação for alto, o custo de manter a transformação em sincronia aumentará acentuadamente\. |
 | Quais são as tendências da proposta de evolução?                                                                                                      | O artigo aponta com continuação a inclusão da generalização da abordagem para outras configurações em que a evolução do esquema também é um problema, como ontologias ou esquemas XML\.                                |
 ------------------------------------
-**A15 - An architecture for managing database evolution**
+**A13 - An architecture for managing database evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                       |
 |------|------|
 | Título                                                                                                                                                | An Architecture for Managing Database Evolution                                                                                                                                                                                                 |
@@ -241,7 +209,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | O estudo apresenta malefício mas apresenta que ocorre problemas relacionados com evolução das restrições de integridade\.                                                                                                                       |
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo apresenta como trabalho futuro a análise dos problemas de integridade e suporte dentro da arquitetura para evolução de relacionamento\.                                                                                                |
 ------------------------------------
-**A16 - An entity-relationship approach to schema evolution**
+**A14 - An entity-relationship approach to schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                   |
 |------|------|
 | Título                                                                                                                                                | An Entity\-Relationship Approach to Schema Evolution                                                                                                                                        |
@@ -257,7 +225,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | O estudo não apresenta malefício                                                                                                                                                            |
 | Quais são as tendências da proposta de evolução?                                                                                                      | O artigo não apresenta tendências\.                                                                                                                                                         |
 ------------------------------------
-**A17 - Application and relational database co-refactoring**
+**A15 - Application and relational database co-refactoring**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                         |
 |------|------|
 | Título                                                                                                                                                | Application and Relational Database Co\-Refactoring                                                                                                                                                                                                                                                               |
@@ -273,7 +241,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | Alguém pode ter medo da aplicabilidade em cenários complexos, se a proposta pode realmente economizar tempo em cenários do mundo real                                                                                                                                                                             |
 | Quais são as tendências da proposta de evolução?                                                                                                      | Utilização de técnicas como o MDD\.                                                                                                                                                                                                                                                                               |
 ------------------------------------
-**A18 - Automated co-evolution of conceptual models, physical databases, and mappings**
+**A16 - Automated co-evolution of conceptual models, physical databases, and mappings**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |------|------|
 | Título                                                                                                                                                | Automated co\-evolution of conceptual models, physical databases, and mappings                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
@@ -290,7 +258,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 
 ------------------------------------
-**A19 - Automatic adaptation of software applications to database evolution by graph differencing and AOP-based dynamic patching*  
+**A17 - Automatic adaptation of software applications to database evolution by graph differencing and AOP-based dynamic patching*  
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                |
 |------|------|
 | Título                                                                                                                                                | Automatic Adaptation of Software Applications to Database Evolution by Graph Differencing and AOP\-based Dynamic Patching                                                                                                                                                                |
@@ -307,7 +275,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo apresenta como tendência a realização de estudos empíricos com casos industriais e tentaremos fornecer políticas de adaptação mais precisas para situações mais complexas\.                                                                                                     |
                                                                           
 ------------------------------------
-**A20 - Automating database schema evolution in information system upgrades**    
+**A18 - Automating database schema evolution in information system upgrades**    
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 |------|------|
 | Título                                                                                                                                                | Automating Database Schema Evolution in Information System Upgrades                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
@@ -324,7 +292,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Se concentrarão nos efeitos da evolução do esquema na proveniência dos dados, no design de metodologias ágeis para o design do banco de dados e nos fluxos de trabalho da evolução do esquema\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
                                                                                  
 ------------------------------------
-**A21 - Automating the database schema evolution process**
+**A19 - Automating the database schema evolution process**
 | Perguntas                                                                                                                                             | Respostas |
 |------|------|
 | Título                                                                                                                                                |           |
@@ -341,7 +309,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      |           |
 
 ------------------------------------
-**A22 - AutonomousDB: A tool for autonomic propagation of schema updates in heterogeneous multi-database environments**
+**A20 - AutonomousDB: A tool for autonomic propagation of schema updates in heterogeneous multi-database environments**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                |
 |------|------|
 | Título                                                                                                                                                | AutonomousDB: a Tool for Autonomic Propagation of Schema Updates in Heterogeneous Multi\-Database Environments                                                                                                                                                                                                                           |
@@ -358,7 +326,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | As tendências do estudo estão relacionados à extensão da ferramenta para suportar mais plataformas, para desenvolver um gerador de Triggers e Packages mais genérico e capaz de alterar características do esquema físico para cada plataforma e implementar a funcionalidade de scripts para serem executados em usuários específicos\. |
 
 ------------------------------------
-**A23 - Axiomatization of the evolution of XML database schema**
+**A21 - Axiomatization of the evolution of XML database schema**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                  |
 |------|------|
 | Título                                                                                                                                                | Axiomatization of the Evolution of XML Database Schema                                                                                                                                                                                                     |
@@ -375,10 +343,10 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não possui                                                                                                                                                                                                                                                 |
 
 ------------------------------------
-**A24 - Beyond database schema evolution**
+**A22 - Beyond database schema evolution**
 
 ------------------------------------
-**A25 - Cleager: Eager schema evolution in NoSQL document stores**
+**A23 - Cleager: Eager schema evolution in NoSQL document stores**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                             |
 |------|------|
 | Título                                                                                                                                                | Cleager: Eager Schema Evolution in NoSQL Document Stores                                                                                              |
@@ -395,7 +363,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo não apresenta tendências\.                                                                                                                   |
 
 ------------------------------------
-**A26 - CoDEL  A relationally complete language for database evolution**
+**A24 - CoDEL  A relationally complete language for database evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                               |
 |------|------|
 | Título                                                                                                                                                | CoDEL – A Relationally Complete Language for Database Evolution                                                                                                                                                         |
@@ -412,7 +380,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo aponta como tendência iniciar mais implementações de recursos de evolução de banco de dados apropriados nos SGBDs no mercado, para que os métodos de desenvolvimento ágil cheguem à camada de banco de dados\. |
 
 ------------------------------------
-**A27 - CODS: Evolving data efficiently and scalably in column oriented databases**
+**A25 - CODS: Evolving data efficiently and scalably in column oriented databases**
 
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |------|------|
@@ -429,7 +397,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | O estudo não apresenta malefícios                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo não apresenta tendências\.                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 ------------------------------------
-**A28 - Continuous deployment and schema evolution in SQL databases**
+**A26 - Continuous deployment and schema evolution in SQL databases**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                  |
 |------|------|
 | Título                                                                                                                                                | Continuous Deployment and Schema Evolution in SQL Databases                                                                                                                                                                                                                                                                                                                |
@@ -445,7 +413,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      | Este dado não foi apresentado de forma explícita entretanto com o estado atual do estudo e difícil ver uma total aplicabilidade da ferramenta de apoio\.                                                                                                                                                                                                                   |
 | Quais são as tendências da proposta de evolução?                                                                                                      | Colocar o Continuous Deployment e o Canary Releases no alcance de mais engenheiros de software e de lançamento                                                                                                                                                                                                                                                             |
 ------------------------------------
-**A29 - ControVol: A framework for controlled schema evolution in NoSQL application development**
+**A27 - ControVol: A framework for controlled schema evolution in NoSQL application development**
 
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                       |
 |------|------|
@@ -463,7 +431,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo apresenta como tendência o lançamento da estrutura como plugin para o eclipse\.                                                                                                                                                                        |
 
 ------------------------------------
-**A30 - DAHLIA: A visual analyzer of database schema evolution**
+**A28 - DAHLIA: A visual analyzer of database schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |------|------|
 | Título                                                                                                                                                | DAHLIA: A Visual Analyzer of Database Schema Evolution                                                                                                                                                                                                                                                                                                                                                                                                          |
@@ -480,7 +448,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
 ------------------------------------
-**A31 - Data schema design as a schema evolution process**
+**A29 - Data schema design as a schema evolution process**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                             |
 |------|------|
 | Título                                                                                                                                                | Data schema design as a schema evolution process                                                                                                                                                                                                                                                                                                      |
@@ -497,7 +465,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo não apresenta tendências                                                                                                                                                                                                                                                                                                                     |
 
 ------------------------------------
-**A32 - Database evolution for software product lines**
+**A30 - Database evolution for software product lines**
 | Perguntas                                                                                                                                             | Respostas|
 |------|------|
 | Título                                                                                                                                                | Database Evolution for Software Product Lines                                                                                                                                                                                                                                                                                                                                                   |
@@ -514,7 +482,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo não apresenta tendências\.                                                                                                                                                                                                                                                                                                                                                             |
 
 ------------------------------------
-**A33 - Database evolution: the {DB}-{MAIN} approach**
+**A31 - Database evolution: the {DB}-{MAIN} approach**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 |------|------|
 | Título                                                                                                                                                | Database Evolution: the DB\-MAIN Approach                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
@@ -531,25 +499,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo não apresenta tendências                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
 ------------------------------------
-**A34 - Database reverse engineering based on meta-models**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A35 - Database schema evolution through the specification and maintenance of changes on entities and relationships**
+**A32 - Database schema evolution through the specification and maintenance of changes on entities and relationships**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                  |
 |------|------|
 | Título                                                                                                                                                | Database Schema Evolution through the Specification and Maintenance of Changes on Entities and Relationships                                                                                                                                                                               |
@@ -566,7 +516,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo apresenta que pretende construir um protótipo para a exploração da evolução de esquemas em diferentes modelos de bancos de dados, e também para experimentar a integração de esquemas na tentativa de facilitar a interoperabilidade em um sistema de bancos de dados múltiplos\. |
 
 ------------------------------------
-**A36 - Database schema evolution using ever diagrams**
+**A33 - Database schema evolution using ever diagrams**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                               |
 |------|------|
 | Título                                                                                                                                                | Database Schema Evolution using EVER Diagrams                                                                                                                                                                                                                           |
@@ -583,7 +533,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Construir um protótipo para a exploração da evolução do esquema em sistemas de banco de dados\. acesso multiparadigmático aos bancos de dados                                                                                                                           |
 
 ------------------------------------
-**A37 - Design and implementation of database schema evolution for service continuity of web-based internet applications**
+**A34 - Design and implementation of database schema evolution for service continuity of web-based internet applications**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 |------|------|
 | Título                                                                                                                                                | Design and implementation of database schema evolution for service continuity of web\-based internet applications                                                                                                                                                                                                                                                                                                                                                                       |
@@ -600,7 +550,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 ------------------------------------
-**A38 - Detecting and Preventing Program Inconsistencies under Database Schema Evolution**
+**A35 - Detecting and Preventing Program Inconsistencies under Database Schema Evolution**
 | Perguntas|Respostas|
 |------|------|
 | Título                                                                                                                                                ||
@@ -618,7 +568,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      ||
 | Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
-**A39 - Domain-knowledge-guided schema evolution for accounting database systems**
+**A36 - Domain-knowledge-guided schema evolution for accounting database systems**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                              |
 |------|------|
 | Título                                                                                                                                                | Domain\-Knowledge\-Guided Schema Evolution for Accounting Database Systems                                                                                                                             |
@@ -635,7 +585,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo apresenta como tendencia a exploração de conhecimentos de domínio mais específicos para guiar a evolução do esquema                                                                           |
 
 ------------------------------------
-**A40 - Evolutionary database design: Enhancing data abstraction through database modularization to achieve graceful schema evolution**
+**A37 - Evolutionary database design: Enhancing data abstraction through database modularization to achieve graceful schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                          |
 |------|------|
 | Título                                                                                                                                                | Evolutionary Database Design: Enhancing Data Abstraction Through Database Modularization to Achieve Graceful Schema Evolution                                                                                                      |
@@ -652,7 +602,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo apresenta como tendência a extensão do processo evolucionário de projeto de modularização de banco de dados para mudanças intra\-módulo\. Além disso, a criação de uma linguagem de definição de módulo de banco de dados |
 
 ------------------------------------
-**A41 - Experiences with EDO: An evolutionary database optimizer**
+**A38 - Experiences with EDO: An evolutionary database optimizer**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                               |
 |------|------|
 | Título                                                                                                                                                | Experiences with EDO: An evolutionary database optimizer                                                                                                                                                                                                                                                                                                                                                                |
@@ -669,7 +619,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Uma extensão futura envolve a noção de distância entre representações internas, juntamente com uma teoria subjacente para a convergência de estratégias de busca para o nosso espaço de solução\. Isso será baseado nos processos de Markov\.                                                                                                                                                                           |
 
 ------------------------------------
-**A42 - Extending a view mechanism to support schema evolution in federated database systems**
+**A39 - Extending a view mechanism to support schema evolution in federated database systems**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                             |
 |------|------|
 | Título                                                                                                                                                | Extending a View Mechanism to Support Schema Evolution in Federated Database Systems                                                                                                                                                                  |
@@ -686,7 +636,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo não apresenta tendência                                                                                                                                                                                                                      |
 
 ------------------------------------
-**A43 - Graceful database schema evolution: The PRISM workbench**
+**A40 - Graceful database schema evolution: The PRISM workbench**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                               |
 |------|------|
 | Título                                                                                                                                                | Graceful Database Schema Evolution: the PRISM Workbench                                                                                                                                                                                                                                                                                                                                                 |
@@ -703,7 +653,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | O estudo apresenta que deverá ter mais atenção dedicada ao problema do gerenciamento de atualizações, que será abordado a partir dos sólidos fundamentos do PRISM\. Planejam dar suporte a consultas temporais ricas sobre essa preciosa coleção de metadados e, integrando o PRISM com a suíte de ferramentas de \[8\], para possibilitar a análise a posteriori das histórias de evolução de esquemas |
 
 ------------------------------------
-**A44 - Growing up with stability: How open-source relational databases evolve**
+**A41 - Hecataeus: A what-if analysis tool for database schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                               |
 |------|------|
 | Título                                                                                                                                                | Hecataeus: A what\-if analysis tool for database schema evolution                                                                                       |
@@ -720,24 +670,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Integração de uma extensão simples do SQL com cláusulas relacionadas à evolução de construções importantes é um dos nossos objetivos mais importantes\. |
 
 ------------------------------------
-**A45 - Hecataeus: A what-if analysis tool for database schema evolution**
-| Perguntas                                                                                                                                             | Respostas                                                                                                                                               |
-|------|------|
-| Título                                                                                                                                                | Hecataeus: A what\-if analysis tool for database schema evolution                                                                                       |
-| Autor\(es\)                                                                                                                                           | George Papastefanatos ; Fotini Anagnostou ; Yannis Vassiliou ; Panos Vassiliadis                                                                        |
-| Ano                                                                                                                                                   | 2008                                                                                                                                                    |
-| Qual conferência/anal o artigo foi publicado?                                                                                                         | 2008 12th European Conference on Software Maintenance and Reengineering                                                                                 |
-| O objetivo está claro?                                                                                                                                | Sim                                                                                                                                                     |
-| Esse estudo aborda                                                                                                                                    | Evolução de Esquema de Banco de Dados                                                                                                                   |
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           | Esta versão da ferramenta serve somente para banco de dados que utilizam SQL\.                                                                          |
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? | Não apresenta                                                                                                                                           |
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?                        | Determina o impacto das mudanças no banco de dados, através de um "graph" de impacto\.                                                                  |
-| Quais são os benefícios da proposta de evolução?                                                                                                      | Poder verificar onde no sistema será impactado devido as mudanças do banco de dados\.                                                                   |
-| Quais são as malefícios da proposta de evolução?                                                                                                      | Não apresenta\.                                                                                                                                         |
-| Quais são as tendências da proposta de evolução?                                                                                                      | Integração de uma extensão simples do SQL com cláusulas relacionadas à evolução de construções importantes é um dos nossos objetivos mais importantes\. |
-
-------------------------------------
-**A46 - HECATAEUS: Regulating schema evolution**
+**A42 - HECATAEUS: Regulating schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |------|------|
 | Título                                                                                                                                                | HECATAEUS: Regulating schema evolution                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
@@ -754,7 +687,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 
 ------------------------------------
-**A47 - Language extensions for the automation of database schema evolution**
+**A43 - Language extensions for the automation of database schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                        |
 |------|------|
 | Título                                                                                                                                                | Language extensions for the automation of database schema evolution                                                                                                                                                                                                                              |
@@ -771,7 +704,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Identificação de padrões de sequências de evolução\.                                                                                                                                                                                                                                             |
 
 ------------------------------------
-**A48 - Lossless conditional schema evolution**
+**A44 - Lossless conditional schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                            |
 |------|------|
 | Título                                                                                                                                                | Lossless Conditional Schema Evolution                                                                                                                                |
@@ -788,7 +721,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Aumentar a otimização na resolução da incompatibilidade\.                                                                                                            |
 
 ------------------------------------
-**A49 - Management Of Schema Evolution In Databases**
+**A45 - Managing the evolution and customization of database schemas in information system ecosystems**
 | Perguntas|Respostas|
 |------|------|
 | Título                                                                                                                                                ||
@@ -806,43 +739,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      ||
 | Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
-**A50 - Managing and Querying Transaction-time Databases Under Schema Evolution**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A51 - Managing the evolution and customization of database schemas in information system ecosystems**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A52 - Managing the history of metadata in support for DB archiving and schema evolution**
+**A56 - Managing the history of metadata in support for DB archiving and schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |------|------|
 | Título                                                                                                                                                | Managing the history of metadata in support for DB archiving and schema evolution                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
@@ -859,7 +756,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
 ------------------------------------
-**A53 - MeDEA: A database evolution architecture with traceability**
+**A47 - MeDEA: A database evolution architecture with traceability**
 | Perguntas|Respostas|
 |------|------|
 | Título                                                                                                                                                ||
@@ -877,25 +774,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      ||
 | Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
-**A54 - Metadata to support data warehouse evolution**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A55 - Model-Driven reengineering of database**
+**A48 - Model-Driven reengineering of database**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                             |
 |------|------|
 | Título                                                                                                                                                | Model\-Driven Reengineering of Database                                                                                                                                               |
@@ -912,7 +791,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Aprimoramento deste tipo de modelo e adaptação para que possa servir bem em todos os casos\.                                                                                          |
 
 ------------------------------------
-**A56 - Model-driven, view-based evolution of relational databases**
+**A49 - Model-driven, view-based evolution of relational databases**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                           |
 |------|------|
 | Título                                                                                                                                                | Model–Driven, View–Based Evolution of Relational Databases                                                                                                                                                                          |
@@ -929,7 +808,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Outros tipos de técnica de views para serem utilizadas\.                                                                                                                                                                            |
 
 ------------------------------------
-**A57 - Modeling data warehouse schema evolution over extended hierarchy semantics**
+**A50 - Modeling data warehouse schema evolution over extended hierarchy semantics**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 |------|------|
 | Título                                                                                                                                                | Modeling data warehouse schema evolution over extended hierarchy semantics                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
@@ -946,7 +825,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Automatizar a geração de gatilhos e procedimentos armazenados a partir de regras especificadas no registro de dados ou na lógica de primeira ordem e Integrar o modelo a outras pesquisas relacionadas, como versionamento e consulta cruzada de versões e modelagem de processos ETL\.                                                                                                                                                                                                                                                                             |
 
 ------------------------------------
-**A58 - Models@run.time for object-relational mapping supporting schema evolution**
+**A51 - Models@run.time for object-relational mapping supporting schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                           |
 |------|------|
 | Título                                                                                                                                                | Models@run\.time for object\-relational mapping supporting schema evolution                                                                                                                                                         |
@@ -963,7 +842,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Realizar avaliações deste tipo de abordagem em termos de praticidade e escalabilidade\.                                                                                                                                             |
 
 ------------------------------------
-**A59 - Multidimensional schema evolution: Integrating new OLAP requirements**
+**A52 - Multidimensional schema evolution: Integrating new OLAP requirements**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                |
 |------|------|
 | Título                                                                                                                                                | Multidimensional schema evolution: Integrating new OLAP requirements                                                                                                                                                                                                     |
@@ -980,7 +859,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Como tendência os autores apresentam o desenvolvimento de uma ferramenta para visualizar os MS \(O que caracteriza um Data Mart \- DM\) e destacar os impactos da evolução no esquema em um Data Ware House atualmente estão trabalhando nisto apenas para o Data Mart\. |
 
 ------------------------------------
-**A60 - Multitemporal conditional schema evolution**
+**A53 - Multitemporal conditional schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                       |
 |------|------|
 | Título                                                                                                                                                | Multitemporal conditional schema evolution                                                                                                                                                                                                      |
@@ -997,7 +876,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta tendências                                                                                                                                                                                                                        |
 
 ------------------------------------
-**A61 - NoSQL schema evolution and big data migration at scale**
+**A54 - NoSQL schema evolution and big data migration at scale**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                           |
 |------|------|
 | Título                                                                                                                                                | NoSQL schema evolution and big data migration at scale\.                                                                                                                                                                                                                                                            |
@@ -1014,7 +893,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | A criação de um modelo de custo holístico que capture as compensações envolvidas na escolha de uma estratégia de migração\.                                                                                                                                                                                         |
 
 ------------------------------------
-**A62 - Preserving XML queries during schema evolution**
+**A55 - Preserving XML queries during schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                      |
 |------|------|
 | Título                                                                                                                                                | Preserving XML queries during schema evolution                                                                                                                                                                 |
@@ -1031,7 +910,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Esses casos não são abordados neste estudo e serão abordados em um artigo futuro\.                                                                                                                             |
 
 ------------------------------------
-**A63 - PRIMA: Archiving and querying historical data with evolving schemas**
+**A56 - PRIMA: Archiving and querying historical data with evolving schemas**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                        |
 |------|------|
 | Título                                                                                                                                                | PRIMA: Archiving and querying historical data with evolving schemas                                                                                              |
@@ -1048,7 +927,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta                                                                                                                                                    |
 
 ------------------------------------
-**A64 - Requirements ontology and multi-representation strategy for database schema evolution**
+**A57 - Robust and simple database evolution**
 | Perguntas|Respostas|
 |------|------|
 | Título                                                                                                                                                ||
@@ -1066,25 +945,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      ||
 | Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
-**A65 - Robust and simple database evolution**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A66 - Schema {Evolution} in {Data} {Warehouses}**
+**A58 - Schema {Evolution} in {Data} {Warehouses}**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                |
 |------|------|
 | Título                                                                                                                                                | Schema Evolution in Data Warehouses                                                                                                                                                                                                      |
@@ -1101,7 +962,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Novas técnicas de visualziação\.                                                                                                                                                                                                         |
 
 ------------------------------------
-**A67 - Schema evolution and gravitation to rigidity: A tale of calmness in the lives of structured data**
+**A59 - Schema evolution and gravitation to rigidity: A tale of calmness in the lives of structured data**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |------|------|
 | Título                                                                                                                                                | Schema evolution and gravitation to rigidity: A tale of calmness in the lives of structured data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
@@ -1118,25 +979,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | não apresenta                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 ------------------------------------
-**A68 - Schema evolution for databases and data warehouses**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A69 - Schema evolution for object-based accounting database systems**
+**A60 - Schema evolution for object-based accounting database systems**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                              |
 |------|------|
 | Título                                                                                                                                                | Schema Evolution for Object\-Based Accounting Database Systems                                                                                                                                                                                                                                         |
@@ -1153,7 +996,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Explorar conhecimento de domínios específicos para orientar a evolução do esqueça\.                                                                                                                                                                                                                    |
 
 ------------------------------------
-**A70 - Schema evolution in data warehousing environments a schema transformation-based approach**
+**A61 - Schema evolution in data warehousing environments a schema transformation-based approach**
 | Perguntas|Respostas|
 |------|------|
 | Título                                                                                                                                                ||
@@ -1171,7 +1014,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      ||
 | Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
-**A71 - Schema evolution via multi-version metadata in SaaS**
+**A62 - Schema evolution via multi-version metadata in SaaS**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                      |
 |------|------|
 | Título                                                                                                                                                | Schema evolution via multi\-version metadata in SaaS                                                                                                                                                                                                                                           |
@@ -1188,7 +1031,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Atualizar para aderir a evoluções mais complexas como a combinação entre tabelas, divisão entre outras\.                                                                                                                                                                                       |
 
 ------------------------------------
-**A72 - Schema repository for database schema evolution**
+**A63 - Schema repository for database schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                  |
 |------|------|
 | Título                                                                                                                                                | Schema Repository for Database Schema Evolution                                                                                                                                                                                                                                            |
@@ -1205,7 +1048,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Criação de um protótipo utilizando a abordagem apresentada\.                                                                                                                                                                                                                               |
 
 ------------------------------------
-**A73 - Self-healing data exchange process under evolving schemas: A new mapping adaptation approach based on self-optimization**
+**A64 - Self-healing data exchange process under evolving schemas: A new mapping adaptation approach based on self-optimization**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                          |
 |------|------|
 | Título                                                                                                                                                | Self\-healing data exchange process under evolving schemas: A new mapping adaptation approach based on self\-optimization                                                                                                                                                                                                                                                                                          |
@@ -1222,7 +1065,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Utilização de aprendizado de máquina para o mapeamento entre os esquemas\.                                                                                                                                                                                                                                                                                                                                         |
 
 ------------------------------------
-**A74 - SQL/SE: A Query Language Extension for Databases Supporting Schema Evolution**
+**A65 - SQL/SE: A Query Language Extension for Databases Supporting Schema Evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                  |
 |------|------|
 | Título                                                                                                                                                | SQL/SE: A Query Language Extension for Databases Supporting Schema Evolution                                                                                                                                                                                                               |
@@ -1239,7 +1082,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta                                                                                                                                                                                                                                                                              |
 
 ------------------------------------
-**A75 - Strategy for database application evolution: The DB-MAIN approach**
+**A66 - Strategy for database application evolution: The DB-MAIN approach**
 | Perguntas|Respostas|
 |------|------|
 | Título                                                                                                                                                ||
@@ -1257,25 +1100,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      ||
 | Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
-**A76 - Support for schema evolution in data stream management systems**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A77 - Supporting database evolution: Using ontologies matching**
+**A67 - Supporting database evolution: Using ontologies matching**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |------|------|
 | Título                                                                                                                                                | Supporting database evolution: Using ontologies matching                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
@@ -1292,7 +1117,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Criação de um protótipo para o uso de ontologias e validar seu uso\.                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 ------------------------------------
-**A78 - Supporting schema evolution in schema-less NoSQL data stores**
+**A68 - Supporting schema evolution in schema-less NoSQL data stores**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                              |
 |------|------|
 | Título                                                                                                                                                | Supporting schema evolution in schema\-less NoSQL data stores                                                                                                                                          |
@@ -1309,7 +1134,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Realizar avaliações empíricas com esta abordagem com o intuito de estudar uma melhor entropia para este contexto\.                                                                                     |
 
 ------------------------------------
-**A79 - Synchronization of queries and views upon schema evolutions: A survey**
+**A69 - The PRISM workwench: Database schema evolution without tears**
 | Perguntas|Respostas|
 |------|------|
 | Título                                                                                                                                                ||
@@ -1327,25 +1152,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      ||
 | Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
-**A80 - The PRISM workwench: Database schema evolution without tears**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A81 - The schema evolution and data migration framework of the environmental mass database IMIS**
+**A70 - The schema evolution and data migration framework of the environmental mass database IMIS**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                          |
 |------|------|
 | Título                                                                                                                                                | The schema evolution and data migration framework of the environmental mass database IMIS                                                                                                                                                                          |
@@ -1362,43 +1169,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta\.                                                                                                                                                                                                                                                    |
 
 ------------------------------------
-**A82 - Three levels of reuse for supporting the evolution of database schemas**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A83 - Toward a database refactoring support tool**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A84 - Towards an efficient and effective framework for the evolution of scientific databases**
+**A71 - Towards an efficient and effective framework for the evolution of scientific databases**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                               |
 |------|------|
 | Título                                                                                                                                                | Towards an efficient and effective framework for the evolution of scientific databases                                                                                                                                                                                                                                                                                  |
@@ -1415,7 +1186,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Aumentar o nível de abstração desta parte de evolução\.                                                                                                                                                                                                                                                                                                                 |
 
 ------------------------------------
-**A85 - Transaction-based specification of database evolution**
+**A72 - Transaction-based specification of database evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                   |
 |------|------|
 | Título                                                                                                                                                | Transaction\-Based Specification of Database Evolution                                                                                                                                      |
@@ -1432,45 +1203,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      |                                                                                                                                                                                             |
 
 ------------------------------------
-**A86 - Understanding database schema evolution: A case study**
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-
-------------------------------------
-**A87 - Understanding schema evolution as a basis for database reengineering**
-
-| Perguntas|Respostas|
-|------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
-------------------------------------
-**A88 - Update rewriting and integrity constraint maintenance in a schema evolution support system: PRISM++**
+**A73 - Update rewriting and integrity constraint maintenance in a schema evolution support system: PRISM++**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |------|------|
 | Título                                                                                                                                                | Update rewriting and integrity constraint maintenance in a schema evolution support system: PRISM\+\+                                                                                                                                                                                                                                                                                                                     |
@@ -1487,7 +1220,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta de forma explícita\.                                                                                                                                                                                                                                                                                                                                                                                        |
 
 ------------------------------------
-**A89 - VESEL: Visual exploration of schema evolution using provenance queries**
+**A74 - VESEL: Visual exploration of schema evolution using provenance queries**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |------|------|
 | Título                                                                                                                                                | VESEL: Visual exploration of schema evolution using provenance queries                                                                                                                                                                                                                                                                                                                                                                                            |
@@ -1504,7 +1237,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Adoção de outras linguagens além do BiDEL para representação da evolução do schema\.                                                                                                                                                                                                                                                                                                                                                                              |
 
 ------------------------------------
-**A90 - Worry-free database upgrades: Automated model-driven evolution of schemas and complex mappings**
+**A75 - Worry-free database upgrades: Automated model-driven evolution of schemas and complex mappings**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |------|------|
 | Título                                                                                                                                                | Worry\-free database upgrades: automated model\-driven evolution of schemas and complex mappings                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
@@ -1521,7 +1254,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Traduzir alterações incrementais em um modelo em mudanças incrementais                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
 ------------------------------------
-**A91 - Zero-downtime SQL database schema evolution for continuous deployment**
+**A76 - Zero-downtime SQL database schema evolution for continuous deployment**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 |------|------|
 | Título                                                                                                                                                | Zero\-Downtime SQL Database Schema Evolution for Continuous Deployment                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
