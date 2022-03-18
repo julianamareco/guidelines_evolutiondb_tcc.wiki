@@ -255,7 +255,7 @@
 | Quais são as tendências da proposta de evolução?                                                                                                      | Não apresenta\.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 
 ------------------------------------
-**A17 - Automatic adaptation of software applications to database evolution by graph differencing and AOP-based dynamic patching*  
+**A17 - Automatic adaptation of software applications to database evolution by graph differencing and AOP-based dynamic patching**  
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                |
 |------|------|
 | Título                                                                                                                                                | Automatic Adaptation of Software Applications to Database Evolution by Graph Differencing and AOP\-based Dynamic Patching                                                                                                                                                                |
@@ -736,7 +736,7 @@
 | Quais são as malefícios da proposta de evolução?                                                                                                      ||
 | Quais são as tendências da proposta de evolução?                                                                                                      ||
 ------------------------------------
-**A56 - Managing the history of metadata in support for DB archiving and schema evolution**
+**A46 - Managing the history of metadata in support for DB archiving and schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |------|------|
 | Título                                                                                                                                                | Managing the history of metadata in support for DB archiving and schema evolution                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
@@ -1134,20 +1134,20 @@
 **A69 - The PRISM workwench: Database schema evolution without tears**
 | Perguntas|Respostas|
 |------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
+| Título                                                                                                                                                |The PRISM workwench: Database schema evolution without tears|
+| Autor\(es\)                                                                                                                                           |Curino, C.A,  Moon, H.J,  Ham, M.W,  Zaniolo, C.|
+| Ano                                                                                                                                                   |2009|
+| Qual conferência/anal o artigo foi publicado?                                                                                                         |International Conference on Data Engineering|
+| O objetivo está claro?                                                                                                                                |Sim|
+| Esse estudo aborda                                                                                                                                    |Evolução de Esquema de Banco de Dados|
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           |Esquema Relacional|
 | Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
+|Apresenta uma própria ferramenta, PRISM que suporta evolução de esquema relacional|
 | Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
+|Apenas realiza|
+| Quais são os benefícios da proposta de evolução?                                                                                                      |Interface intuitiva e operacional um nível de previsibilidade e independência lógica do processo de evolução|
+| Quais são as malefícios da proposta de evolução?                                                                                                      |Não apresenta|
+| Quais são as tendências da proposta de evolução?                                                                                                      |Não apresenta|
 ------------------------------------
 **A70 - The schema evolution and data migration framework of the environmental mass database IMIS**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                          |
