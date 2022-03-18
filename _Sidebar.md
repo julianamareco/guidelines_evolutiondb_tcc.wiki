@@ -15,7 +15,7 @@ SUMÁRIO
      - [Estudos Selecionados](https://github.com/julianamareco/TCC/wiki/Condu%C3%A7%C3%A3o#estudos-selecionados)
      - [Avaliação de Qualidade](https://github.com/julianamareco/guidelines_evolutiondb_tcc/wiki/Condu%C3%A7%C3%A3o#avalia%C3%A7%C3%A3o-da-qualidade)
      - [Extração de Dados](https://github.com/julianamareco/guidelines_evolutiondb_tcc/wiki/Extra%C3%A7%C3%A3o-de-Dados)
-     - [Análise de Dados](https://github.com/julianamareco/TCC/wiki/Condu%C3%A7%C3%A3o#an%C3%A1lise-de-dados)
+     - [Análise de Dados](https://github.com/julianamareco/guidelines_evolutiondb_tcc/wiki/An%C3%A1lise-dos-Dados)
 
 Contatos:
 * Juliana Mareco: _julianamareco18@gmail.com_
