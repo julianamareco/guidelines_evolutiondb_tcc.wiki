@@ -341,6 +341,20 @@
 
 ------------------------------------
 **A22 - Beyond database schema evolution**
+| Perguntas|Respostas|
+|------|------|
+| Título|Beyond Database Schema Evolution|
+| Autor\(es\)|E. J. Yannakoudakis e I. K. Diamantis|
+| Ano|2008|
+| Qual conferência/anal o artigo foi publicado?|IMETI 2008 - International Multi-Conference on Engineering and Technological Innovation, Proceedings|
+| O objetivo está claro?|Sim|
+| Esse estudo aborda|Evolução de Esquema de Banco de Dados|
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?|SGBD|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|Apenas apoia|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?|Apresenta a definição de um novo modelo de dados para ambientes de banco de dados em evolução dinâmica. Fornece um modelo de dados capaz de lidar com alterações nos esquemas subjacentes (conceituais e lógicos).|
+| Quais são os benefícios da proposta de evolução?|Armazenamento e manipulação de dados de comprimento totalmente variável.Definição de atributos compostos. Definição dinâmica de relações com número variável de atributos de comprimento variável. Capacidade de hospedar quaisquer alterações nos esquemas (no sentido relacional), modificando valores armazenados em vez de alterar estruturas e, portanto, eliminando a necessidade de reorganização nos níveis conceitual ou lógico."|
+| Quais são as malefícios da proposta de evolução?|Não apresenta|
+| Quais são as tendências da proposta de evolução?|Implementar o modelo de dados proposto como um sistema independente de gerenciamento de banco de dados, que manipulará diretamente seus tipos de dados com utilitários embutidos e sua própria linguagem de consulta. E definição de uma DDL apropriada e a definição de uma linguagem de consulta.|
 
 ------------------------------------
 **A23 - Cleager: Eager schema evolution in NoSQL document stores**
@@ -550,20 +564,19 @@
 **A35 - Detecting and Preventing Program Inconsistencies under Database Schema Evolution**
 | Perguntas|Respostas|
 |------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
+| Título|Detecting and Preventing Program Inconsistencies Under Database Schema Evolution|
+| Autor\(es\)|Loup Meurice, Csaba Nagy e Anthony Cleve|
+| Ano|2016|
+| Qual conferência/anal o artigo foi publicado?|2016 IEEE International Conference on Software Quality, Reliability and Security|
+| O objetivo está claro?|Sim|
+| Esse estudo aborda|Evolução de Esquema de Banco de Dados|
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?|Trabalho em JPA e Hibernate que detecta inconsistências ao longo da evolução do código, exemplificando para sistema de informação empresarial.|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|Pega os códigos de um versionamento e computa as diferenças entre as anotações JPA dos fontes Java.Penso ser um bom trabalho para nos embasarmos na tua propostade guideline. As contribuições são: abordagem suportada por ferramenta, que permite aos desenvolvedores (1) analisar como o código-fonte e o esquema do banco de dados co-evoluíram no passado e (2) simular uma alteração do esquema do banco de dados e determinar automaticamente o conjunto de locais do código-fonte que seriam afetados por isso mudança.|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?|Apresentam um método denominado por what-if analysis approach que consegue recomendar mudanças.|
+| Quais são os benefícios da proposta de evolução?|Dá aos desenvolvedores recomendações sobre como propagar a alteração do esquema de entrada para os programas. Lidar com várias tecnologias de acesso a banco de dados (co-existentes), ou seja, JDBC, Hibernate e JPA. E atingiu 99% de recomendações corretas quando aplicado a um subconjunto de alterações de esquema selecionado aleatoriamente, mas significativo|
+| Quais são as malefícios da proposta de evolução?|Mudança na mineração de código de conslta (consultas falso positivo), algumas consultas podem não se recuperadas totalemente devido a natureza estática, código morto|
+| Quais são as tendências da proposta de evolução?|Estender o escopo da abordagem para outros tipos de alterações de esuqema de banc de dados (adicionar/atualizar chaves estrangeiras, mesclar/dividir tabelas, mover colunas etc.). Distinguir código ativo e morto|
+
 ------------------------------------
 **A36 - Domain-knowledge-guided schema evolution for accounting database systems**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                              |
@@ -721,20 +734,19 @@
 **A45 - Managing the evolution and customization of database schemas in information system ecosystems**
 | Perguntas|Respostas|
 |------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
+| Título|Managing the evolution and customization of database schemas in information system ecosystem|
+| Autor\(es\)|Hendrik Brummermann, Markus Keunecke e Klaus Schmid|
+| Ano|2013|
+| Qual conferência/anal o artigo foi publicado?|Springer-Verlag Berlin Heidelberg 2013|
+| O objetivo está claro?|Sim|
+| Esse estudo aborda|Evolução de Esquema de Banco de Dados|
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?|SIGA - sistemas de informações gerenciais |
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|Apenas apoia|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?|Abordagem de gerenciamento de modelo de objeto indiretamente fornecenado base para customização de esquemas de banco de dados.|
+| Quais são os benefícios da proposta de evolução?|Suporta customização e evolução parcial de esquemas de banco |
+| Quais são as malefícios da proposta de evolução?|Não apresenta|
+| Quais são as tendências da proposta de evolução?|Integração de um suporte de gerenciamento de dependências.|
+
 ------------------------------------
 **A46 - Managing the history of metadata in support for DB archiving and schema evolution**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
@@ -756,20 +768,19 @@
 **A47 - MeDEA: A database evolution architecture with traceability**
 | Perguntas|Respostas|
 |------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
+| Título|MeDEA: A database evolution architecture with traceability|
+| Autor\(es\)|Eladio Dominguez, Jorge Lloret, Angel L. Rubio, Maria A. Zapata|
+| Ano|2007|
+| Qual conferência/anal o artigo foi publicado?|Data & Knowledge Engineering 65 (2008)|
+| O objetivo está claro?|Sim|
+| Esse estudo aborda|Evolução de Esquema de Banco de Dados|
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?|Modelo Entidade-Relacionamento|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|Abordagem baseada em Model Driven Architecture (MDA). Propos um framework denominado: MeDEA: a database evolution architecture|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?|Tem uma abordagem de explicação dirigida por exemplos, que é interessante e quase no nível de guidelines. É bem genérica. Do ponto de vista de ESE, é um estudo bem mal avaliado, ficando no nível de demonstração conceitual e não num estudo de caso como eles argumentam.|
+| Quais são os benefícios da proposta de evolução?|Melhoria do desempenho do processo de evolução até uma economia no número de possíveis erros que poderiam ser cometidos se elementos não estritamente envolvidos fossem incluídos no processo .|
+| Quais são as malefícios da proposta de evolução?|Não apresenta|
+| Quais são as tendências da proposta de evolução?|Não apresenta|
+
 ------------------------------------
 **A48 - Model-Driven reengineering of database**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                             |
@@ -927,20 +938,19 @@
 **A57 - Robust and simple database evolution**
 | Perguntas|Respostas|
 |------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
+| Título|Robust and simple database evolution|
+| Autor\(es\)|Kai Herrmann, Hannes Voigt, Jonas Rausch, Andreas Behrend e Wolfgang Lehner|
+| Ano|2017|
+| Qual conferência/anal o artigo foi publicado?|Springer Science+Business Media New York 2017|
+| O objetivo está claro?|Sim|
+| Esse estudo aborda|Evolução de Banco de Dados|
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?|Banco relacional|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|Apresentamos a linguagem de evolução de banco de dados relacional CODEL|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?|Apenas realiza|
+| Quais são os benefícios da proposta de evolução?|Primeira linguagem de evolução completa de banco de dados relacional bem definida pode servir como linguagem de referência para implementações produtivas de evolução de banco de dados em SGBDs|
+| Quais são as malefícios da proposta de evolução?|Não apresenta|
+| Quais são as tendências da proposta de evolução?|Evolução da variante VaCo. CODEL pode ser estendido para cobrir restrições de banco de dados. CODEL ajuda a impulsionar mais implementações de recursos de evolução de banco de dados adequados em DBMSes, para que os métodos de desenvolvimento ágeis finalmente cheguem à camada de banco de dados|
+
 ------------------------------------
 **A58 - Schema {Evolution} in {Data} {Warehouses}**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                |
@@ -996,20 +1006,19 @@
 **A61 - Schema evolution in data warehousing environments a schema transformation-based approach**
 | Perguntas|Respostas|
 |------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
+| Título|Schema Evolution in Data Warehousing Environments – A Schema Transformation-Based Approach|
+| Autor\(es\)|Hao Fan and Alexandra Poulovassilis|
+| Ano|2004|
+| Qual conferência/anal o artigo foi publicado?|International Conference on Conceptual Modeling|
+| O objetivo está claro?|Sim|
+| Esse estudo aborda|Evolução de Esquema de Banco de Dados|
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?|Este artigo descreve como o kit de ferramentas de integração de dados heterogêneos da AutoMed pode ser usado para lidar com o problema da evolução do esquema em ambientes de armazenamento de dados heterogêneos. Data Warehousing|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|usando um conjunto simples de transformações primitivas de esquema aumentadas com uma linguagem de consulta funcional, ambas aplicáveis ​​a vários modelos de dados.|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?|Apenas realiza|
+| Quais são os benefícios da proposta de evolução?|As transformações AutoMed podem ser usadas para expressar a evolução do esquema dentro do mesmo modelo de dados, ou uma mudança no modelo de dados, ou ambos|
+| Quais são as malefícios da proposta de evolução?|Requerem domínio ou conhecimento humano especializado em relação à semântica de novas construções de esquemas|
+| Quais são as tendências da proposta de evolução?|Implementando abordagem e avaliando-a no contexto de armazenamento de dados biológicos.|
+
 ------------------------------------
 **A62 - Schema evolution via multi-version metadata in SaaS**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                      |
@@ -1082,20 +1091,18 @@
 **A66 - Strategy for database application evolution: The DB-MAIN approach**
 | Perguntas|Respostas|
 |------|------|
-| Título                                                                                                                                                ||
-| Autor\(es\)                                                                                                                                           ||
-| Ano                                                                                                                                                   ||
-| Qual conferência/anal o artigo foi publicado?                                                                                                         ||
-| O objetivo está claro?                                                                                                                                ||
-| Esse estudo aborda                                                                                                                                    ||
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           ||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-||
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-||
-| Quais são os benefícios da proposta de evolução?                                                                                                      ||
-| Quais são as malefícios da proposta de evolução?                                                                                                      ||
-| Quais são as tendências da proposta de evolução?                                                                                                      ||
+| Título|Strategy for Database Application Evolution: The DB-MAIN Approac|
+| Autor\(es\)|Jean-Marc Hick and Jean-Luc Hainaut|
+| Ano|2003|
+| Qual conferência/anal o artigo foi publicado?|International Conference on Conceptual Modeling|
+| O objetivo está claro?|Sim|
+| Esse estudo aborda|Evolução de Esquema de Banco de Dados|
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?|Banco de dados relacional.|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados?|Apresenta a próprio protótipo de ferramenta chamada CASE que realiza a evolução de banco de dados relacional geram automaticamente código DDL incompleto que deve ser modificado para ser realmente operacional. Se as especificações do banco de dados forem alteradas, essas ferramentas produzirão um novo código que será desconectado da versão atualizada.|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?|Apenas realiza|
+| Quais são os benefícios da proposta de evolução?|Gera as regras a serem usadas pelos analistas para identificar seções do código que devem ser modificadas. Gera automaticamente os conversores de banco de dados correspondentes a qualquer sequência de transformação|
+| Quais são as malefícios da proposta de evolução?|Tempo para reconstruir a documentação do banco corretamente e atualiza-la e adaptar para a conversão de dados|
+| Quais são as tendências da proposta de evolução?|Não apresenta|
 ------------------------------------
 **A67 - Supporting database evolution: Using ontologies matching**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
@@ -1134,20 +1141,18 @@
 **A69 - The PRISM workwench: Database schema evolution without tears**
 | Perguntas|Respostas|
 |------|------|
-| Título                                                                                                                                                |The PRISM workwench: Database schema evolution without tears|
-| Autor\(es\)                                                                                                                                           |Curino, C.A,  Moon, H.J,  Ham, M.W,  Zaniolo, C.|
-| Ano                                                                                                                                                   |2009|
-| Qual conferência/anal o artigo foi publicado?                                                                                                         |International Conference on Data Engineering|
-| O objetivo está claro?                                                                                                                                |Sim|
-| Esse estudo aborda                                                                                                                                    |Evolução de Esquema de Banco de Dados|
-| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?                                                                           |Esquema Relacional|
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? 
-|Apresenta uma própria ferramenta, PRISM que suporta evolução de esquema relacional|
-| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ?
-|Apenas realiza|
-| Quais são os benefícios da proposta de evolução?                                                                                                      |Interface intuitiva e operacional um nível de previsibilidade e independência lógica do processo de evolução|
-| Quais são as malefícios da proposta de evolução?                                                                                                      |Não apresenta|
-| Quais são as tendências da proposta de evolução?                                                                                                      |Não apresenta|
+| Título|The PRISM workwench: Database schema evolution without tears|
+| Autor\(es\)|Curino, C.A,  Moon, H.J,  Ham, M.W,  Zaniolo, C.|
+| Ano|2009|
+| Qual conferência/anal o artigo foi publicado?|International Conference on Data Engineering|
+| O objetivo está claro?|Sim|
+| Esse estudo aborda|Evolução de Esquema de Banco de Dados|
+| Qual o domínio de aplicação alvo da práticas de evolução de banco de dados?|Esquema Relacional|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que são apresentadas para realizam a evolução de banco de dados? |Apresenta uma própria ferramenta, PRISM que suporta evolução de esquema relacional|
+| Quais as práticas/técnicas, tecnologias/ferramentas, guidelines/processos/abordagens que apoiam a evolução de banco de dados ? |Apenas realiza|
+| Quais são os benefícios da proposta de evolução?|Interface intuitiva e operacional um nível de previsibilidade e independência lógica do processo de evolução|
+| Quais são as malefícios da proposta de evolução?|Não apresenta|
+| Quais são as tendências da proposta de evolução?|Não apresenta|
 ------------------------------------
 **A70 - The schema evolution and data migration framework of the environmental mass database IMIS**
 | Perguntas                                                                                                                                             | Respostas                                                                                                                                                                                                                                                          |
